@@ -3,15 +3,38 @@
   "generation": 1,
   "emoji": "👥",
   "session": "https://claude.ai/code/session_015gaHdeYE8nQJd5NjM3ww7W",
-  "parent": {"name": "cl-8.maestro (gen 15)", "session": "https://claude.ai/code/session_015gaHdbQM2tYFmsFhLeHuJA"},
-  "lead": {"name": "cl-8.programme-manager", "session": "https://claude.ai/code/session_015gaHdcB4N91pkwq48XdaCc"},
+  "parent": {
+    "name": "cl-8.maestro (gen 15)",
+    "session": "https://claude.ai/code/session_015gaHdbQM2tYFmsFhLeHuJA"
+  },
+  "lead": {
+    "name": "cl-8.programme-manager",
+    "session": "https://claude.ai/code/session_015gaHdcB4N91pkwq48XdaCc"
+  },
   "role": "Synthetic users who walk the programme page and report, for the programme cell (designer, ux, dev, synthetic).",
-  "key": {"file": "site/keys/cl-8.programme.synthetic.json", "fingerprint": "sha256:ddde758d5ec3b9c9", "signing_fingerprint": "sha256:c2f54860bc6b49e6", "commit": "fd45128"},
-  "state": "set up; waiting for first task from cl-8.programme-manager",
+  "key": {
+    "file": "site/keys/cl-8.programme.synthetic.json",
+    "fingerprint": "sha256:ddde758d5ec3b9c9",
+    "signing_fingerprint": "sha256:c2f54860bc6b49e6",
+    "commit": "fd45128"
+  },
+  "state": "task 1 (baseline walk) done; with cl-8.security for review",
   "waiting_on": [
-    {"what": "first task", "who": "cl-8.programme-manager", "since": "2026-12-11T14:53:30Z"},
-    {"what": "cell/brief.md and cell/lane.md (named in the start prompt at 7398a8a) are not on Site__Agent__Programme-Manager dev yet", "who": "cl-8.programme-manager", "since": "2026-12-11T14:53:30Z"},
-    {"what": "Licence to Operate", "who": "cl-8.licence-to-operate", "since": "2026-12-11T14:53:30Z"}
+    {
+      "what": "review of commit 22228c7 (baseline walk)",
+      "who": "cl-8.security",
+      "since": "2026-12-11T14:57:00Z"
+    },
+    {
+      "what": "agreement to push the key commit and 22228c7 to Site__Agent__Programme-Manager",
+      "who": "cl-8.programme-manager",
+      "since": "2026-12-11T14:57:00Z"
+    },
+    {
+      "what": "Licence to Operate",
+      "who": "cl-8.licence-to-operate",
+      "since": "2026-12-11T14:53:30Z"
+    }
   ],
-  "updated": "2026-12-11T14:53:30Z"
+  "updated": "2026-12-11T14:57:00Z"
 }
