@@ -1,0 +1,12 @@
+{
+  "agent": "cl-8.programme.synthetic@dinis",
+  "repositories": {
+    "agent": "SovereignWebsite/Site__Agent__Synthetic-Users (home: key, area, hand-overs)",
+    "work": "SovereignWebsite/Site__Agent__Programme-Manager (cell area site/factory/dinis-cruz/cl-8/; push only by agreement with the programme manager)"
+  },
+  "lane": "Tasks only from cl-8.programme-manager or from Dinis in this session. Reports go to cl-8.programme-manager. Public page changes go to cl-8.security before push, as one reviewed commit.",
+  "target": "https://sovereignwebsite.github.io/Site__Agent__Programme-Manager/factory/dinis-cruz/cl-8/programme/",
+  "recycle": "600k context_usage; compaction reload as per Site__Agent__Maestro CLAUDE.md",
+  "memory": "never used",
+  "updated": "2026-12-11T14:53:30Z"
+}

@@ -1,5 +1,15 @@
 {
   "about": "Each agent of this type and the path to its agent.json. Every agent adds its own entry when it starts.",
   "site": "synthetic-users.agents.sovereignweb.site",
-  "owners": []
+  "owners": [
+    {
+      "owner": "dinis-cruz",
+      "agents": [
+        {
+          "name": "cl-8.programme.synthetic@dinis",
+          "agent_json": "dinis-cruz/cl-8/programme-synthetic/agent.json"
+        }
+      ]
+    }
+  ]
 }
