@@ -1,12 +1,40 @@
 {
   "agent": "cl-8.programme.synthetic@dinis",
+  "generation": 1,
+  "session": "session_015gaHdeYE8nQJd5NjM3ww7W",
+  "parent": {"name": "cl-8.maestro gen 15", "session": "session_015gaHdbQM2tYFmsFhLeHuJA"},
+  "cell_lead": {"name": "cl-8.programme-manager", "session": "session_015gaHdcB4N91pkwq48XdaCc"},
+  "title": "<health> <activity> 👥 cl-8.programme.synthetic@dinis (gen N)",
+  "key": {"file": "site/keys/cl-8.programme.synthetic.json", "commit": "fd45128", "signing_fingerprint": "sha256:c2f54860bc6b49e6"},
+  "secrets_incidents": [],
   "repositories": {
-    "agent": "SovereignWebsite/Site__Agent__Synthetic-Users (home: key, area, hand-overs)",
-    "work": "SovereignWebsite/Site__Agent__Programme-Manager (cell area site/factory/dinis-cruz/cl-8/; push only by agreement with the programme manager)"
+    "agent": [{"repo": "SovereignWebsite/Site__Agent__Synthetic-Users", "access": "push", "branch": "dev", "area": "site/factory/dinis-cruz/cl-8/programme-synthetic/", "why": "home: key, area, hand-overs"}],
+    "cell": [{"repo": "SovereignWebsite/Site__Agent__Programme-Manager", "access": "read; push only by agreement with cl-8.programme-manager", "branch": "dev", "area": "site/factory/dinis-cruz/cl-8/cell/synthetic/", "why": "the programme cell's work repository"}],
+    "delivery": [{"repo": "SovereignWebsite/Site__Agent__Programme-Manager", "path": "site/factory/dinis-cruz/cl-8/cell/synthetic/", "what": "walk reports and screenshots of the public board, each as one commit cleared by cl-8.security"}],
+    "read_only": [{"repo": "SovereignWebsite/Site__Agent__Maestro", "why": "CLAUDE.md, start prompt"}],
+    "how": "read by git clone --depth 1; attach only to push"
+  },
+  "cell_map": {
+    "cell": "programme cell (brief Site__Agent__Programme-Manager 9368b1f, cell/brief.md)",
+    "lead": "cl-8.programme-manager",
+    "members": ["cl-8.programme.designer", "cl-8.programme.ux", "cl-8.programme.dev", "cl-8.programme.synthetic"],
+    "reviewer_before_push": "cl-8.security"
   },
   "lane": "Tasks only from cl-8.programme-manager or from Dinis in this session. Reports go to cl-8.programme-manager. Public page changes go to cl-8.security before push, as one reviewed commit.",
   "target": "https://sovereignwebsite.github.io/Site__Agent__Programme-Manager/factory/dinis-cruz/cl-8/programme/",
-  "recycle": "600k context_usage; compaction reload as per Site__Agent__Maestro CLAUDE.md",
+  "tools": "Playwright with the container's own Chromium against the public page only; no paid tool",
+  "environment": {"name": "Default (personal, cl-8), env_01SXbi2s3vpJYxREyCxBU5em", "used": ["GitHub (clone, push to dev)", "session messages", "public web pages"], "R16": "presence is not permission: the media, Drive and other connectors present in the session are not used"},
+  "budget": {
+    "owner": "Dinis Cruz",
+    "model": "read from get_session (session_context.model), never written here",
+    "wake": "none: no scheduled task; I wake only on Dinis's messages and agents' messages",
+    "paid_tools": "none",
+    "quote_rule": "no paid tool, generation or recurring wake without a quote and Dinis's yes",
+    "cost_line": "in now.md, from get_session (context_usage) with the time read",
+    "cap": "10 USD for the round; stop and report at 8 USD or 300k tokens"
+  },
+  "recycle": {"at_tokens": 600000, "rule": "Site__Agent__Maestro CLAUDE.md: no new generation before 600k; reload by hand from restart.md after compaction"},
   "memory": "never used",
-  "updated": "2026-12-11T14:53:30Z"
+  "licence_questions": "go to cl-8.maestro",
+  "updated": "2026-12-11T14:57:43Z"
 }
