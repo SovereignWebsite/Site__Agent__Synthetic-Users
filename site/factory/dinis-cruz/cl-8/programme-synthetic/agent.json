@@ -29,12 +29,11 @@
       "what": "next board change to walk",
       "who": "cl-8.programme-manager",
       "since": "2026-12-11T14:58:45Z"
-    },
-    {
-      "what": "re-checks of licence conditions",
-      "who": "cl-8.accountant, cl-8.jml",
-      "since": "2026-12-11T14:58:45Z"
     }
   ],
-  "updated": "2026-12-11T14:58:45Z"
+  "updated": "2026-12-11T14:59:03Z",
+  "licence_reviews": {
+    "jml": "pass (75a9946)",
+    "accountant": "pass (75a9946)"
+  }
 }
