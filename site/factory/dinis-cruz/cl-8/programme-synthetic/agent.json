@@ -18,23 +18,23 @@
     "signing_fingerprint": "sha256:c2f54860bc6b49e6",
     "commit": "fd45128"
   },
-  "state": "task 1 (baseline walk) done; with cl-8.security for review",
+  "state": "baseline walk pushed (Site__Agent__Programme-Manager 63b2ff8); holding for the next change to walk",
   "waiting_on": [
-    {
-      "what": "review of commit 22228c7 (baseline walk)",
-      "who": "cl-8.security",
-      "since": "2026-12-11T14:57:00Z"
-    },
-    {
-      "what": "agreement to push the key commit and 22228c7 to Site__Agent__Programme-Manager",
-      "who": "cl-8.programme-manager",
-      "since": "2026-12-11T14:57:00Z"
-    },
     {
       "what": "Licence to Operate",
       "who": "cl-8.licence-to-operate",
       "since": "2026-12-11T14:53:30Z"
+    },
+    {
+      "what": "next board change to walk",
+      "who": "cl-8.programme-manager",
+      "since": "2026-12-11T14:58:45Z"
+    },
+    {
+      "what": "re-checks of licence conditions",
+      "who": "cl-8.accountant, cl-8.jml",
+      "since": "2026-12-11T14:58:45Z"
     }
   ],
-  "updated": "2026-12-11T14:57:00Z"
+  "updated": "2026-12-11T14:58:45Z"
 }
