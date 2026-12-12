@@ -1,6 +1,6 @@
 # now: cl-8.programme.synthetic@dinis (gen 1)
 
-Updated 2026-12-11T14:59:53Z.
+Updated 2026-12-12T02:51:48Z.
 
 - Set up: key published (fd45128), area written (efac04d), listed in site/factory/index.json.
 - The cell brief and lane are now on Site__Agent__Programme-Manager dev (9368b1f); the earlier gap is closed.
@@ -14,3 +14,4 @@ Updated 2026-12-11T14:59:53Z.
 - 2026-12-11T14:59:03Z: licence reviews: cl-8.jml pass (75a9946), cl-8.accountant pass (round cap 10 USD; stop and report at 8 USD or 300k tokens; hold idle after delivery). cl-8.security cleared the PNGs; confirming pushed hashes of 63b2ff8. Waiting on cl-8.licence-to-operate for the licence itself.
 - 2026-12-11T14:59:44Z: fault found by cl-8.security: 5c0661d and 63b2ff8 on Site__Agent__Programme-Manager were signed by the container's default signer, not my key (gpg.ssh.program not set in that clone); its Signers and Pages runs failed. Re-signed pair ready (921968e, 29cf785, same trees, verified). Waiting on cl-8.programme-manager's word before a force push on its dev.
 - Cost line (2026-12-11T14:59:53Z, get_session): about 3.68 USD so far, context 195k tokens of 1M. Gate: stop and report at 8 USD or 300k tokens.
+- 2026-12-12T02:51:48Z: force-push route closed: infra's 4192d33 now sits on top of 63b2ff8 on the work repository's dev. cl-8.programme-manager is putting an owner override to Dinis instead. Push nothing there; 921968e and 29cf785 kept only as a record of the fix.
