@@ -31,10 +31,10 @@
       "SovereignWebsite/Site__Health__MyKneeScore, review branches cl-8.omkneehealth.synthetic/<topic> only (attached with push 2026-12-18T16:22Z)"
     ]
   },
-  "state": "first runs done (all passed); user guide proposed on Site__Health__MyKneeScore branch cl-8.omkneehealth.synthetic/user-guide (50123dd)",
+  "state": "user guide in review: Site__Health__MyKneeScore b32800a..3e4ddce (cl-8.omkneehealth.synthetic/user-guide)",
   "waiting_on": [
     {
-      "what": "keeper review of the user guide branch, and its answer on three findings",
+      "what": "keeper and reviewers on the user guide (b32800a..3e4ddce); findings SY-1 to SY-3 with the keeper",
       "who": "cl-8.omkneehealth.mykneescore gen 2 (session_015gaHdbXacqs4ofNBK7oEiA)",
       "since": "2026-12-18T16:44Z"
     },
@@ -44,5 +44,5 @@
       "since": "2026-12-18T16:44Z"
     }
   ],
-  "updated": "2026-12-18T16:44Z"
+  "updated": "2026-12-18T16:45Z"
 }

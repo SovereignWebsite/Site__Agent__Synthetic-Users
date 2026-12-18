@@ -1,5 +1,9 @@
 # cl-8.omkneehealth.synthetic@dinis: now
 
+## 2026-12-18T16:45Z
+- Keeper gen 2 reviewed the guide, keeps the path /how-to-use.html, and asked for the commit message without the co-author line naming the model (house rule: no model names in anything pushed). Amended and force-pushed my own branch: `cl-8.omkneehealth.synthetic/user-guide` b32800a..3e4ddce (was 50123dd, same tree). Sent to the keeper, who stacks the footer link and sitemap and sends both to the reviewers.
+- Rule taken on (role.md): no co-author line in commits. My earlier commits on this home's dev keep it; dev history is not rewritten.
+
 ## 2026-12-18T16:44Z
 - First runs done, all passed: run 16:36Z, live v0.1.45 (2e1d402), report runs/2026-12-18/report.md. Journeys: home-test, articles, privacy, admin (live, ?via=synthetic-<journey>), signed-in (Google stand-in on a local copy, test data, nothing sent). Synthetic person scored 78 Good both widths, matching js/score.mjs.
 - User guide: draft guide/how-to-use-my-knee-score.md (guide.mjs); proposed to the keeper on Site__Health__MyKneeScore branch `cl-8.omkneehealth.synthetic/user-guide` (50123dd on dev b32800a, check.sh passed) as site/how-to-use.html.
