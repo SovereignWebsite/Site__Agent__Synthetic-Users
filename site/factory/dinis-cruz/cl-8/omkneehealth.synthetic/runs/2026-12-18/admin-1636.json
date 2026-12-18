@@ -2,7 +2,7 @@
  "journey": "admin",
  "via": "synthetic-admin",
  "base": "https://mykneescore.health.sovereignweb.site/",
- "started": "2026-12-18T16:31:56Z",
+ "started": "2026-12-18T16:36:47Z",
  "agent": "cl-8.omkneehealth.synthetic@dinis",
  "runs": [
   {
@@ -14,11 +14,11 @@
      "path": "/admin/",
      "query": "?via=synthetic-admin",
      "status": 200,
-     "ms": 416,
+     "ms": 301,
      "nav": {
-      "ttfb": 230,
-      "dom": 244,
-      "load": 414
+      "ttfb": 118,
+      "dom": 155,
+      "load": 299
      },
      "title": "How this site was made: My Knee Score",
      "shot": "screenshots/admin/01-admin-1280.png"
@@ -29,11 +29,11 @@
      "path": "/admin/changes/",
      "query": "?via=synthetic-admin",
      "status": 200,
-     "ms": 383,
+     "ms": 313,
      "nav": {
-      "ttfb": 172,
-      "dom": 380,
-      "load": 380
+      "ttfb": 117,
+      "dom": 310,
+      "load": 310
      },
      "title": "Change control: My Knee Score",
      "shot": "screenshots/admin/02-admin-changes-1280.png"
@@ -44,11 +44,11 @@
      "path": "/admin/requests.html",
      "query": "?via=synthetic-admin",
      "status": 200,
-     "ms": 573,
+     "ms": 405,
      "nav": {
-      "ttfb": 137,
-      "dom": 569,
-      "load": 570
+      "ttfb": 111,
+      "dom": 401,
+      "load": 402
      },
      "title": "Requests to Google: My Knee Score",
      "shot": "screenshots/admin/03-admin-requests-1280.png"
@@ -59,11 +59,11 @@
      "path": "/",
      "query": "?debug=on&via=synthetic-admin",
      "status": 200,
-     "ms": 1279,
+     "ms": 1126,
      "nav": {
-      "ttfb": 134,
-      "dom": 1146,
-      "load": 1274
+      "ttfb": 115,
+      "dom": 1014,
+      "load": 1123
      },
      "title": "My Knee Score | Measure your knee health in five minutes",
      "shot": "screenshots/admin/04-debug-home-1280.png"
@@ -71,12 +71,12 @@
     {
      "id": "debug-test",
      "label": "Debug mode: start the test, the panel lists the calls",
-     "ms": 873
+     "ms": 863
     },
     {
      "id": "debug-panel",
      "label": "Debug mode: open the Debug panel",
-     "ms": 844,
+     "ms": 843,
      "shot": "screenshots/admin/05-debug-panel-1280.png"
     },
     {
@@ -85,11 +85,11 @@
      "path": "/my-scores.html",
      "query": "?debug=on&via=synthetic-admin",
      "status": 200,
-     "ms": 520,
+     "ms": 630,
      "nav": {
-      "ttfb": 89,
-      "dom": 514,
-      "load": 517
+      "ttfb": 96,
+      "dom": 623,
+      "load": 626
      },
      "title": "My area | My Knee Score",
      "shot": "screenshots/admin/06-debug-my-area-1280.png"
@@ -110,7 +110,7 @@
      "step": "debug-test",
      "directive": "style-src-elem",
      "source": "https://accounts.google.com/gsi/client",
-     "line": 446,
+     "line": 443,
      "column": 9260,
      "sample": ""
     },
@@ -118,7 +118,7 @@
      "step": "debug-my-area",
      "directive": "style-src-elem",
      "source": "https://accounts.google.com/gsi/client",
-     "line": 446,
+     "line": 443,
      "column": 9260,
      "sample": ""
     }
@@ -137,11 +137,11 @@
      "path": "/admin/",
      "query": "?via=synthetic-admin",
      "status": 200,
-     "ms": 376,
+     "ms": 332,
      "nav": {
-      "ttfb": 149,
-      "dom": 188,
-      "load": 373
+      "ttfb": 136,
+      "dom": 180,
+      "load": 327
      },
      "title": "How this site was made: My Knee Score",
      "shot": "screenshots/admin/01-admin-390.png"
@@ -152,11 +152,11 @@
      "path": "/admin/changes/",
      "query": "?via=synthetic-admin",
      "status": 200,
-     "ms": 356,
+     "ms": 348,
      "nav": {
-      "ttfb": 135,
-      "dom": 353,
-      "load": 353
+      "ttfb": 155,
+      "dom": 344,
+      "load": 344
      },
      "title": "Change control: My Knee Score",
      "shot": "screenshots/admin/02-admin-changes-390.png"
@@ -167,11 +167,11 @@
      "path": "/admin/requests.html",
      "query": "?via=synthetic-admin",
      "status": 200,
-     "ms": 465,
+     "ms": 488,
      "nav": {
-      "ttfb": 140,
-      "dom": 462,
-      "load": 462
+      "ttfb": 134,
+      "dom": 486,
+      "load": 486
      },
      "title": "Requests to Google: My Knee Score",
      "shot": "screenshots/admin/03-admin-requests-390.png"
@@ -182,11 +182,11 @@
      "path": "/",
      "query": "?debug=on&via=synthetic-admin",
      "status": 200,
-     "ms": 1225,
+     "ms": 1246,
      "nav": {
-      "ttfb": 136,
-      "dom": 1111,
-      "load": 1222
+      "ttfb": 135,
+      "dom": 1115,
+      "load": 1243
      },
      "title": "My Knee Score | Measure your knee health in five minutes",
      "shot": "screenshots/admin/04-debug-home-390.png"
@@ -194,12 +194,12 @@
     {
      "id": "debug-test",
      "label": "Debug mode: start the test, the panel lists the calls",
-     "ms": 869
+     "ms": 862
     },
     {
      "id": "debug-panel",
      "label": "Debug mode: open the Debug panel",
-     "ms": 840,
+     "ms": 836,
      "shot": "screenshots/admin/05-debug-panel-390.png"
     },
     {
@@ -208,11 +208,11 @@
      "path": "/my-scores.html",
      "query": "?debug=on&via=synthetic-admin",
      "status": 200,
-     "ms": 631,
+     "ms": 670,
      "nav": {
-      "ttfb": 92,
-      "dom": 625,
-      "load": 628
+      "ttfb": 95,
+      "dom": 663,
+      "load": 667
      },
      "title": "My area | My Knee Score",
      "shot": "screenshots/admin/06-debug-my-area-390.png"
@@ -252,5 +252,5 @@
    "notes": []
   }
  ],
- "finished": "2026-12-18T16:33:56Z"
+ "finished": "2026-12-18T16:38:47Z"
 }

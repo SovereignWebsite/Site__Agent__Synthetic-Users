@@ -8,6 +8,12 @@
 //   articles    the four articles and the advanced hub, with one advanced questionnaire opened
 //   privacy     the privacy page, "What this page sent" and Pause
 //   admin       the admin pages, the Requests to Google page and debug mode (?debug=on)
+// Journey with the Google stand-in (signed-in screens, TEST DATA, never the live site and never a real account):
+//   signed-in   needs a local checkout of Site__Health__MyKneeScore (--local <its site/ folder>; default
+//               /home/user/site__health__mykneescore/site). The browser is given those local files in place of the live
+//               site, Google sign-in and Drive are replaced by the same in-page stand-in the site's own browser test uses
+//               (tests/ui-drive.test.mjs: a fictional person, made-up results), the counting vault is stubbed so no note
+//               is sent, and every other host is refused. Every screenshot carries a "Test data" label. It is not in "all".
 //
 // Every page is opened with ?via=synthetic-<journey>, so the site's visit counting keeps these visits apart from people's
 // (Site__Template__Observability tools/obs_lib.py v1.5 classes them as "synthetic"). One browser, one page at a time, in
@@ -18,8 +24,8 @@
 // 2440344). Basis: Dinis Cruz, 18 Dec 2026 16:19:23Z: "a synthetic user agent for this MKS website, which we can run
 // manually for now, and should also produce as a site effect the user documentation and screenshots for the site".
 import { createRequire } from 'module'
-import { mkdirSync, writeFileSync } from 'fs'
-import { dirname, join } from 'path'
+import { mkdirSync, writeFileSync, readFileSync, existsSync } from 'fs'
+import { dirname, join, extname } from 'path'
 import { fileURLToPath } from 'url'
 const { chromium } = createRequire(import.meta.url)('playwright')
 
@@ -32,6 +38,65 @@ const which = args.find(a => !a.startsWith('--') && !/^\d+$/.test(a) && !/^https
 
 // The synthetic person. Made up; not a real person's answers. Index into each question's five choices (0 = a, best).
 const SYNTHETIC = { label: 'synthetic test person A (made up)', answers: [1, 0, 2, 1, 1, 0, 2, 1, 0, 1], age: '45' }
+
+// Made-up earlier results for the stand-in's Drive (test data). Answer values as the page holds them (10, 7.5, 5, 2.5, 0).
+const answersOf = (vals) => Object.fromEntries(vals.map((v, i) => ['q' + (i + 1), v]))
+const STANDIN_SEED = [
+  { id: 'synthetic0001', savedAt: '2026-09-02T10:00:00.000Z', label: 'Short Knee Score', answers: answersOf([5, 5, 5, 7.5, 5, 5, 2.5, 5, 7.5, 5]) },
+  { id: 'synthetic0002', savedAt: '2026-10-14T10:00:00.000Z', label: 'Short Knee Score', answers: answersOf([7.5, 7.5, 5, 7.5, 7.5, 7.5, 5, 5, 7.5, 7.5]) },
+  { id: 'synthetic0003', savedAt: '2026-11-25T10:00:00.000Z', label: 'Short Knee Score', answers: answersOf([7.5, 10, 5, 7.5, 7.5, 10, 5, 7.5, 10, 7.5]) },
+]
+// The in-page stand-in for the template's drive-store.mjs, as in the site's own tests/ui-drive.test.mjs (Site__Health__MyKneeScore
+// 2e1d402), trimmed to the happy path: a fictional person, results kept in page memory only.
+const standinStore = (o) => `
+const o = ${JSON.stringify(o)}; const calls = { signIn: 0, save: 0 }; const saved = o.seed.slice();
+window.__drive = { calls, saved };
+export function createDriveStore() {
+  const who = { name: 'Fictional Tester', email: 'fictional@example.com' };
+  return {
+    signIn: () => { calls.signIn++; return Promise.resolve(who); },
+    resume: () => Promise.resolve(o.resumed ? who : null),
+    get driveGranted() { return Boolean(o.resumed); },
+    signOut: () => Promise.resolve(),
+    grantDrive: () => Promise.resolve({ exists: saved.length > 0 }),
+    save: (item) => { calls.save++; saved.push(item); return Promise.resolve({ created: true }); },
+    history: async () => saved.slice(),
+    sheet: (name) => {
+      window.__drive.sheets = window.__drive.sheets || {}; const rows = window.__drive.sheets[name] = window.__drive.sheets[name] || [];
+      return {
+        list: () => Promise.resolve(rows.slice()),
+        save: (item) => { rows.push(item); return Promise.resolve({ created: true }); },
+        saveTyped: ({ id, label, date, score, note }) => { const [y, m, d] = date.split('-').map(Number);
+          rows.push({ id, label, savedAt: new Date(y, m - 1, d, 12).toISOString(), answers: { score: null }, typed: true, score, source: 'typed from paper', date, note: note || null });
+          return Promise.resolve({ created: true }); },
+        remove: (ids) => { for (const id of ids) rows.splice(rows.findIndex((x) => x.id === id), 1); return Promise.resolve({ removed: ids.length, rows: rows.slice() }); },
+      };
+    },
+    removeChecks: (ids) => { for (const id of ids) saved.splice(saved.findIndex((x) => x.id === id), 1); return Promise.resolve({ removed: ids.length, rows: saved.slice() }); },
+  };
+}`
+const TYPES = { '.html': 'text/html', '.js': 'text/javascript', '.mjs': 'text/javascript', '.css': 'text/css', '.woff2': 'font/woff2', '.svg': 'image/svg+xml', '.png': 'image/png', '.jpg': 'image/jpeg', '.json': 'application/json', '.txt': 'text/plain' }
+async function useStandin(ctx, root, origin) {
+  const state = { resumed: false, seed: [] }
+  await ctx.route('**/*', r => r.abort('blockedbyclient'))                                   // nothing else leaves the browser
+  await ctx.route(origin + '/**', r => {                                                     // the local checkout, not the live site
+    let p = new URL(r.request().url()).pathname; if (p.endsWith('/')) p += 'index.html'
+    if (/\/api\/v0\/v[\d.]+\/drive-store\.mjs$/.test(p)) return r.fulfill({ status: 200, contentType: 'text/javascript', body: standinStore(state) })
+    if (/\/api\/v0\/v[\d.]+\/gis\.mjs$/.test(p)) return r.fulfill({ status: 200, contentType: 'text/javascript', body: 'export const loadGis = () => Promise.resolve();' })
+    const f = join(root, p)
+    if (!f.startsWith(root) || !existsSync(f)) return r.fulfill({ status: 404, body: '' })
+    return r.fulfill({ status: 200, contentType: TYPES[extname(f)] || 'application/octet-stream', body: readFileSync(f) })
+  })
+  await ctx.route('https://dev.send.sgraph.ai/**', r => r.fulfill({ status: 200, contentType: 'application/json', body: '{}' }))   // no note is sent
+  await ctx.addInitScript(() => {                                                            // the label on every screenshot
+    const tag = () => { if (document.getElementById('synthetic-test-data')) return; const d = document.createElement('div'); d.id = 'synthetic-test-data'
+      d.textContent = 'Test data: Google stand-in, made-up results'
+      Object.assign(d.style, { position: 'fixed', left: '8px', bottom: '8px', zIndex: 2147483647, background: '#b00020', color: '#fff', font: '600 13px/1.3 system-ui,sans-serif', padding: '6px 10px', borderRadius: '6px', pointerEvents: 'none' })
+      document.documentElement.appendChild(d) }
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', tag); else tag()
+  })
+  return { set: (o) => Object.assign(state, o) }
+}
 
 const JOURNEYS = {
   'home-test': async (j) => {
@@ -123,13 +188,90 @@ const JOURNEYS = {
     })
     await j.go('/my-scores.html', 'debug-my-area', 'Debug mode on My area, signed out', { query: { debug: 'on' } })
   },
+
+  'signed-in': {
+    local: true,
+    run: async (j) => {
+      // Part 1: not signed in yet; sign in with the stand-in from the question before the test, take it, it saves.
+      j.standin.set({ resumed: false, seed: STANDIN_SEED })
+      await j.go('/', 'home', 'The home page (test data)')
+      await j.act('signin-gate', 'Before the questions: Continue with Google', async p => {
+        await p.locator('[data-open-quiz]').first().click()
+        await p.waitForSelector('#driveGate:not([hidden])')
+        await p.locator('#driveGateGo').click()
+        await p.waitForSelector('#driveGateDone:not([hidden])')
+        await p.waitForTimeout(500)
+      })
+      await j.act('signin-start', 'Start the questions', async p => { await p.locator('#driveGateStart').click(); await p.waitForTimeout(500) }, false)
+      for (let i = 0; i < SYNTHETIC.answers.length; i++) {
+        const q = 'q' + (i + 1), letter = 'abcde'[SYNTHETIC.answers[i]]
+        await j.act(`signin-${q}`, `Question ${i + 1}: choice ${letter}`, async p => { await p.locator(`label[for="${q}${letter}"]`).first().click(); await p.waitForTimeout(450) }, false)
+      }
+      await j.act('signin-result', 'See my results: saved to your Google Drive', async p => {
+        await p.locator('#nextBtn').click()
+        await p.waitForSelector('#result.show')
+        await p.waitForFunction(() => window.__drive && window.__drive.saved.length > 0, null, { timeout: 8000 })
+        await p.waitForTimeout(500)
+        await p.locator('#driveBox').scrollIntoViewIfNeeded()
+      })
+      const msg = (await j.page.locator('#driveMsg').textContent().catch(() => '') || '').trim()
+      j.note({ saved_message: msg })
+      if (!/Saved to your Google Drive/.test(msg)) j.fail('signin-result', `save message: ${msg || 'none'}`)
+      await j.act('account-menu', 'The account menu (top right)', async p => {
+        await p.locator('#result').evaluate(() => window.scrollTo(0, 0)).catch(() => {})
+        await p.locator('#quizExit').click().catch(() => {})
+        await p.waitForTimeout(400)
+        await p.locator('#account').click()
+        await p.waitForTimeout(500)
+      })
+
+      // Part 2: My area, signed in (kept sign-in), with made-up earlier results.
+      j.standin.set({ resumed: true, seed: STANDIN_SEED })
+      await j.go('/my-scores.html', 'my-area', 'My area: latest score and trend (test data)', { wait: '#msHave:not([hidden])' })
+      await j.shot('my-area-list', 'My area: your results', async p => p.locator('#msList').scrollIntoViewIfNeeded())
+      await j.act('my-area-report', 'My area: See the full report', async p => { await p.locator('#msLatestReport').click(); await p.waitForTimeout(600) })
+      await j.act('my-area-report-close', 'Close the report', async p => { await p.locator('#msReportClose').click(); await p.waitForTimeout(300) }, false)
+      await j.act('paper-add', 'Add a score from before: typed in from a paper test', async p => {
+        await p.locator('#msAdd').click()
+        await p.waitForSelector('#msEdit[open]')
+        await p.check('input[name="e-mode"][value="paper"]')
+        await p.fill('#msEditDate', '2026-06-01')
+        await p.fill('#msEditTyped', '64')
+        await p.fill('#msEditNote', 'Synthetic: made up for the guide')
+        await p.waitForTimeout(300)
+      })
+      await j.act('paper-saved', 'The paper score in the list', async p => {
+        await p.locator('#msEditSave').click()
+        await p.waitForSelector('#msEdit:not([open])', { state: 'attached' })
+        await p.waitForTimeout(500)
+        await p.locator('#msList').scrollIntoViewIfNeeded()
+      })
+      await j.act('profile', 'Your data: the "about you" profile', async p => {
+        await p.locator('#msData summary').click()
+        await p.locator('#msProfileLine button').click()
+        await p.waitForSelector('#msProfile[open]')
+        await p.check('input[name="p-knee"][value="right"]')
+        await p.fill('#msProfileBorn', '1981')
+        await p.waitForTimeout(300)
+        await p.locator('#msProfile').scrollIntoViewIfNeeded()
+      })
+      await j.act('your-data', 'Your data: profile saved, CSV download and deleting', async p => {
+        await p.locator('#msProfileSave').click()
+        await p.waitForSelector('#msProfile:not([open])', { state: 'attached' })
+        await p.waitForTimeout(400)
+        await p.locator('#msData').scrollIntoViewIfNeeded()
+      })
+      j.note({ profile_line: ((await j.page.locator('#msProfileLine').textContent().catch(() => '')) || '').trim() })
+    },
+  },
 }
 
 // ---- runner ----
 const stamp = new Date().toISOString().replace(/\.\d+Z$/, 'Z')
 const day = stamp.slice(0, 10), hhmm = stamp.slice(11, 16).replace(':', '')
 const proxy = process.env.HTTPS_PROXY ? { server: process.env.HTTPS_PROXY } : undefined
-const list = which === 'all' ? Object.keys(JOURNEYS) : which.split(',')
+const list = which === 'all' ? Object.keys(JOURNEYS).filter(n => typeof JOURNEYS[n] === 'function') : which.split(',')
+const localRoot = opt('local', '/home/user/site__health__mykneescore/site').replace(/\/?$/, '/')
 for (const n of list) if (!JOURNEYS[n]) { console.error(`unknown journey ${n}; one of: ${Object.keys(JOURNEYS).join(', ')}, all`); process.exit(2) }
 
 const browser = await chromium.launch(proxy ? { proxy } : {})
@@ -140,7 +282,14 @@ try {
     const log = { journey: name, via, base: base.href, started: stamp, agent: 'cl-8.omkneehealth.synthetic@dinis', runs: [] }
     for (const width of widths) {
       const phone = width < 600
-      const ctx = await browser.newContext({ viewport: { width, height: phone ? 844 : 900 }, colorScheme: 'light', isMobile: phone, hasTouch: phone, deviceScaleFactor: 1 })
+      const ctx = await browser.newContext({ viewport: { width, height: phone ? 844 : 900 }, colorScheme: 'light', locale: 'en-GB', timezoneId: 'Europe/London', isMobile: phone, hasTouch: phone, deviceScaleFactor: 1 })
+      const def = typeof JOURNEYS[name] === 'function' ? { run: JOURNEYS[name] } : JOURNEYS[name]
+      let standin = null
+      if (def.local) {
+        if (!existsSync(join(localRoot, 'index.html'))) { console.error(`${name}: no site at ${localRoot}; pass --local <Site__Health__MyKneeScore checkout>/site`); process.exit(2) }
+        standin = await useStandin(ctx, localRoot, base.origin)
+        log.local = localRoot; log.test_data = true
+      }
       await ctx.addInitScript(() => document.addEventListener('securitypolicyviolation', e =>       // where a CSP block comes from
         console.warn('CSPV ' + JSON.stringify({ directive: e.violatedDirective, source: (e.sourceFile || '').replace(/[?#].*$/, ''), line: e.lineNumber, column: e.columnNumber, sample: e.sample }))))
       const page = await ctx.newPage()
@@ -155,7 +304,7 @@ try {
       const file = id => join(dir, `${String(++n).padStart(2, '0')}-${id}-${width}.png`)
       const snap = async (id) => { const f = file(id); await page.screenshot({ path: f }); return f.slice(here.length + 1) }
       const j = {
-        page,
+        page, standin,
         note: o => run.notes.push(o),
         fail: (id, why) => { run.failures.push({ step: id, why }); failures++ },
         async go(path, id, label, o = {}) {
@@ -168,6 +317,7 @@ try {
           const ms = Date.now() - t0
           const nav = await page.evaluate(() => { const e = performance.getEntriesByType('navigation')[0]; return e ? { ttfb: Math.round(e.responseStart), dom: Math.round(e.domContentLoadedEventEnd), load: Math.round(e.loadEventEnd) } : null }).catch(() => null)
           const status = r && r.status ? r.status() : 'error'
+          if (o.wait) await page.waitForSelector(o.wait, { timeout: 10000 }).catch(() => j.fail(id, `never showed ${o.wait}`))
           const step = { id, label, path: u.pathname, query: u.search, status, ms, nav, title: await page.title().catch(() => '') }
           if (status !== 200) j.fail(id, `status ${status}`)
           await page.waitForTimeout(700)
@@ -192,7 +342,7 @@ try {
         },
         async shot(id, label, fn) { return j.act(id, label, async p => { if (fn) await fn(p); await p.waitForTimeout(400) }) },
       }
-      try { await JOURNEYS[name](j) } catch (e) { j.fail(current, String(e.message || e).split('\n')[0]) }
+      try { await def.run(j) } catch (e) { j.fail(current, String(e.message || e).split('\n')[0]) }
       await page.goto('about:blank').catch(() => {})                   // leave the last page, so it sends its read note
       await page.waitForTimeout(1200)
       await ctx.close()

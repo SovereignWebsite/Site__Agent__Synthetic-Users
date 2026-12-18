@@ -2,7 +2,7 @@
  "journey": "home-test",
  "via": "synthetic-home-test",
  "base": "https://mykneescore.health.sovereignweb.site/",
- "started": "2026-12-18T16:31:56Z",
+ "started": "2026-12-18T16:36:47Z",
  "agent": "cl-8.omkneehealth.synthetic@dinis",
  "runs": [
   {
@@ -14,11 +14,11 @@
      "path": "/",
      "query": "?via=synthetic-home-test",
      "status": 200,
-     "ms": 1445,
+     "ms": 1713,
      "nav": {
-      "ttfb": 155,
-      "dom": 1339,
-      "load": 1439
+      "ttfb": 353,
+      "dom": 1611,
+      "load": 1708
      },
      "title": "My Knee Score | Measure your knee health in five minutes",
      "shot": "screenshots/home-test/01-home-1280.png"
@@ -26,13 +26,13 @@
     {
      "id": "home-how",
      "label": "How it works",
-     "ms": 471,
+     "ms": 472,
      "shot": "screenshots/home-test/02-home-how-1280.png"
     },
     {
      "id": "test-start",
      "label": "Start the test",
-     "ms": 664
+     "ms": 666
     },
     {
      "id": "test-gate",
@@ -43,70 +43,70 @@
     {
      "id": "test-gate-skip",
      "label": "Continue without saving",
-     "ms": 639
+     "ms": 645
     },
     {
      "id": "test-q1",
      "label": "Question 1: choice b",
      "shot": "screenshots/home-test/04-test-q1-1280.png",
-     "ms": 782
+     "ms": 783
     },
     {
      "id": "test-q2",
      "label": "Question 2: choice a",
-     "ms": 733
+     "ms": 729
     },
     {
      "id": "test-q3",
      "label": "Question 3: choice c",
-     "ms": 732
+     "ms": 735
     },
     {
      "id": "test-q4",
      "label": "Question 4: choice b",
-     "ms": 738
+     "ms": 735
     },
     {
      "id": "test-q5",
      "label": "Question 5: choice b",
-     "ms": 729
+     "ms": 730
     },
     {
      "id": "test-q6",
      "label": "Question 6: choice a",
-     "ms": 735
+     "ms": 733
     },
     {
      "id": "test-q7",
      "label": "Question 7: choice c",
-     "ms": 734
+     "ms": 735
     },
     {
      "id": "test-q8",
      "label": "Question 8: choice b",
-     "ms": 732
+     "ms": 731
     },
     {
      "id": "test-q9",
      "label": "Question 9: choice a",
-     "ms": 735
+     "ms": 736
     },
     {
      "id": "test-q10",
      "label": "Question 10: choice b",
      "shot": "screenshots/home-test/05-test-q10-1280.png",
-     "ms": 783
+     "ms": 781
     },
     {
      "id": "test-about",
      "label": "About you (optional): age only",
-     "ms": 12,
+     "ms": 11,
      "shot": "screenshots/home-test/06-test-about-1280.png"
     },
     {
      "id": "test-result",
      "label": "See my results",
-     "ms": 1257,
+     "ms": 1256,
      "shot": "screenshots/home-test/07-test-result-1280.png"
     },
     {
@@ -114,148 +114,6 @@
      "label": "The result, scrolled to the per-question detail",
      "ms": 423,
      "shot": "screenshots/home-test/08-test-result-detail-1280.png"
-    }
-   ],
-   "console_errors": [
-    {
-     "step": "home-how",
-     "text": "Applying inline style violates the following Content Security Policy directive 'style-src 'self''. Either the 'unsafe-inline' keyword, a hash ('sha256-88QphsXJQwxKP9xXR175ZSMzpaq6Swzj9u3QQ+G2Wig='), or a nonce ('nonce-...') is required to enable inline execution. The action has been blocked."
-    }
-   ],
-   "csp_violations": [
-    {
-     "step": "home-how",
-     "directive": "style-src-elem",
-     "source": "https://accounts.google.com/gsi/client",
-     "line": 445,
-     "column": 9260,
-     "sample": ""
-    }
-   ],
-   "page_errors": [],
-   "failed_requests": [],
-   "failures": [],
-   "notes": [
-    {
-     "synthetic_person": "synthetic test person A (made up)",
-     "score": "78",
-     "band": "Good (70–84)",
-     "expected": {
-      "score": "78",
-      "band": "Good (70–84)"
-     }
-    }
-   ]
-  },
-  {
-   "width": 390,
-   "steps": [
-    {
-     "id": "home",
-     "label": "The home page",
-     "path": "/",
-     "query": "?via=synthetic-home-test",
-     "status": 200,
-     "ms": 1493,
-     "nav": {
-      "ttfb": 93,
-      "dom": 1346,
-      "load": 1489
-     },
-     "title": "My Knee Score | Measure your knee health in five minutes",
-     "shot": "screenshots/home-test/01-home-390.png"
-    },
-    {
-     "id": "home-how",
-     "label": "How it works",
-     "ms": 476,
-     "shot": "screenshots/home-test/02-home-how-390.png"
-    },
-    {
-     "id": "test-start",
-     "label": "Start the test",
-     "ms": 643
-    },
-    {
-     "id": "test-gate",
-     "label": "Keep your results in your own Google Drive (asked before the questions)",
-     "ms": 402,
-     "shot": "screenshots/home-test/03-test-gate-390.png"
-    },
-    {
-     "id": "test-gate-skip",
-     "label": "Continue without saving",
-     "ms": 650
-    },
-    {
-     "id": "test-q1",
-     "label": "Question 1: choice b",
-     "shot": "screenshots/home-test/04-test-q1-390.png",
-     "ms": 783
-    },
-    {
-     "id": "test-q2",
-     "label": "Question 2: choice a",
-     "ms": 753
-    },
-    {
-     "id": "test-q3",
-     "label": "Question 3: choice c",
-     "ms": 747
-    },
-    {
-     "id": "test-q4",
-     "label": "Question 4: choice b",
-     "ms": 730
-    },
-    {
-     "id": "test-q5",
-     "label": "Question 5: choice b",
-     "ms": 734
-    },
-    {
-     "id": "test-q6",
-     "label": "Question 6: choice a",
-     "ms": 734
-    },
-    {
-     "id": "test-q7",
-     "label": "Question 7: choice c",
-     "ms": 730
-    },
-    {
-     "id": "test-q8",
-     "label": "Question 8: choice b",
-     "ms": 737
-    },
-    {
-     "id": "test-q9",
-     "label": "Question 9: choice a",
-     "ms": 749
-    },
-    {
-     "id": "test-q10",
-     "label": "Question 10: choice b",
-     "shot": "screenshots/home-test/05-test-q10-390.png",
-     "ms": 784
-    },
-    {
-     "id": "test-about",
-     "label": "About you (optional): age only",
-     "ms": 11,
-     "shot": "screenshots/home-test/06-test-about-390.png"
-    },
-    {
-     "id": "test-result",
-     "label": "See my results",
-     "ms": 1257,
-     "shot": "screenshots/home-test/07-test-result-390.png"
-    },
-    {
-     "id": "test-result-detail",
-     "label": "The result, scrolled to the per-question detail",
-     "ms": 426,
-     "shot": "screenshots/home-test/08-test-result-detail-390.png"
     }
    ],
    "console_errors": [
@@ -288,7 +146,149 @@
      }
     }
    ]
+  },
+  {
+   "width": 390,
+   "steps": [
+    {
+     "id": "home",
+     "label": "The home page",
+     "path": "/",
+     "query": "?via=synthetic-home-test",
+     "status": 200,
+     "ms": 1156,
+     "nav": {
+      "ttfb": 97,
+      "dom": 1058,
+      "load": 1150
+     },
+     "title": "My Knee Score | Measure your knee health in five minutes",
+     "shot": "screenshots/home-test/01-home-390.png"
+    },
+    {
+     "id": "home-how",
+     "label": "How it works",
+     "ms": 448,
+     "shot": "screenshots/home-test/02-home-how-390.png"
+    },
+    {
+     "id": "test-start",
+     "label": "Start the test",
+     "ms": 648
+    },
+    {
+     "id": "test-gate",
+     "label": "Keep your results in your own Google Drive (asked before the questions)",
+     "ms": 401,
+     "shot": "screenshots/home-test/03-test-gate-390.png"
+    },
+    {
+     "id": "test-gate-skip",
+     "label": "Continue without saving",
+     "ms": 635
+    },
+    {
+     "id": "test-q1",
+     "label": "Question 1: choice b",
+     "shot": "screenshots/home-test/04-test-q1-390.png",
+     "ms": 768
+    },
+    {
+     "id": "test-q2",
+     "label": "Question 2: choice a",
+     "ms": 734
+    },
+    {
+     "id": "test-q3",
+     "label": "Question 3: choice c",
+     "ms": 730
+    },
+    {
+     "id": "test-q4",
+     "label": "Question 4: choice b",
+     "ms": 715
+    },
+    {
+     "id": "test-q5",
+     "label": "Question 5: choice b",
+     "ms": 719
+    },
+    {
+     "id": "test-q6",
+     "label": "Question 6: choice a",
+     "ms": 736
+    },
+    {
+     "id": "test-q7",
+     "label": "Question 7: choice c",
+     "ms": 748
+    },
+    {
+     "id": "test-q8",
+     "label": "Question 8: choice b",
+     "ms": 754
+    },
+    {
+     "id": "test-q9",
+     "label": "Question 9: choice a",
+     "ms": 747
+    },
+    {
+     "id": "test-q10",
+     "label": "Question 10: choice b",
+     "shot": "screenshots/home-test/05-test-q10-390.png",
+     "ms": 764
+    },
+    {
+     "id": "test-about",
+     "label": "About you (optional): age only",
+     "ms": 11,
+     "shot": "screenshots/home-test/06-test-about-390.png"
+    },
+    {
+     "id": "test-result",
+     "label": "See my results",
+     "ms": 1239,
+     "shot": "screenshots/home-test/07-test-result-390.png"
+    },
+    {
+     "id": "test-result-detail",
+     "label": "The result, scrolled to the per-question detail",
+     "ms": 419,
+     "shot": "screenshots/home-test/08-test-result-detail-390.png"
+    }
+   ],
+   "console_errors": [
+    {
+     "step": "home-how",
+     "text": "Applying inline style violates the following Content Security Policy directive 'style-src 'self''. Either the 'unsafe-inline' keyword, a hash ('sha256-88QphsXJQwxKP9xXR175ZSMzpaq6Swzj9u3QQ+G2Wig='), or a nonce ('nonce-...') is required to enable inline execution. The action has been blocked."
+    }
+   ],
+   "csp_violations": [
+    {
+     "step": "home-how",
+     "directive": "style-src-elem",
+     "source": "https://accounts.google.com/gsi/client",
+     "line": 443,
+     "column": 9260,
+     "sample": ""
+    }
+   ],
+   "page_errors": [],
+   "failed_requests": [],
+   "failures": [],
+   "notes": [
+    {
+     "synthetic_person": "synthetic test person A (made up)",
+     "score": "78",
+     "band": "Good (70–84)",
+     "expected": {
+      "score": "78",
+      "band": "Good (70–84)"
+     }
+    }
+   ]
   }
  ],
- "finished": "2026-12-18T16:32:26Z"
+ "finished": "2026-12-18T16:37:17Z"
 }

@@ -1,0 +1,336 @@
+{
+ "journey": "signed-in",
+ "via": "synthetic-signed-in",
+ "base": "https://mykneescore.health.sovereignweb.site/",
+ "started": "2026-12-18T16:38:47Z",
+ "agent": "cl-8.omkneehealth.synthetic@dinis",
+ "runs": [
+  {
+   "width": 1280,
+   "steps": [
+    {
+     "id": "home",
+     "label": "The home page (test data)",
+     "path": "/",
+     "query": "?via=synthetic-signed-in",
+     "status": 200,
+     "ms": 177,
+     "nav": {
+      "ttfb": 8,
+      "dom": 165,
+      "load": 170
+     },
+     "title": "My Knee Score | Measure your knee health in five minutes",
+     "shot": "screenshots/signed-in/01-home-1280.png"
+    },
+    {
+     "id": "signin-gate",
+     "label": "Before the questions: Continue with Google",
+     "ms": 651,
+     "shot": "screenshots/signed-in/02-signin-gate-1280.png"
+    },
+    {
+     "id": "signin-start",
+     "label": "Start the questions",
+     "ms": 532
+    },
+    {
+     "id": "signin-q1",
+     "label": "Question 1: choice b",
+     "ms": 483
+    },
+    {
+     "id": "signin-q2",
+     "label": "Question 2: choice a",
+     "ms": 701
+    },
+    {
+     "id": "signin-q3",
+     "label": "Question 3: choice c",
+     "ms": 699
+    },
+    {
+     "id": "signin-q4",
+     "label": "Question 4: choice b",
+     "ms": 704
+    },
+    {
+     "id": "signin-q5",
+     "label": "Question 5: choice b",
+     "ms": 696
+    },
+    {
+     "id": "signin-q6",
+     "label": "Question 6: choice a",
+     "ms": 708
+    },
+    {
+     "id": "signin-q7",
+     "label": "Question 7: choice c",
+     "ms": 693
+    },
+    {
+     "id": "signin-q8",
+     "label": "Question 8: choice b",
+     "ms": 699
+    },
+    {
+     "id": "signin-q9",
+     "label": "Question 9: choice a",
+     "ms": 699
+    },
+    {
+     "id": "signin-q10",
+     "label": "Question 10: choice b",
+     "ms": 699
+    },
+    {
+     "id": "signin-result",
+     "label": "See my results: saved to your Google Drive",
+     "ms": 594,
+     "shot": "screenshots/signed-in/03-signin-result-1280.png"
+    },
+    {
+     "id": "account-menu",
+     "label": "The account menu (top right)",
+     "ms": 982,
+     "shot": "screenshots/signed-in/04-account-menu-1280.png"
+    },
+    {
+     "id": "my-area",
+     "label": "My area: latest score and trend (test data)",
+     "path": "/my-scores.html",
+     "query": "?via=synthetic-signed-in",
+     "status": 200,
+     "ms": 75,
+     "nav": {
+      "ttfb": 3,
+      "dom": 68,
+      "load": 72
+     },
+     "title": "My area | My Knee Score",
+     "shot": "screenshots/signed-in/05-my-area-1280.png"
+    },
+    {
+     "id": "my-area-list",
+     "label": "My area: your results",
+     "ms": 435,
+     "shot": "screenshots/signed-in/06-my-area-list-1280.png"
+    },
+    {
+     "id": "my-area-report",
+     "label": "My area: See the full report",
+     "ms": 648,
+     "shot": "screenshots/signed-in/07-my-area-report-1280.png"
+    },
+    {
+     "id": "my-area-report-close",
+     "label": "Close the report",
+     "ms": 322
+    },
+    {
+     "id": "paper-add",
+     "label": "Add a score from before: typed in from a paper test",
+     "ms": 408,
+     "shot": "screenshots/signed-in/08-paper-add-1280.png"
+    },
+    {
+     "id": "paper-saved",
+     "label": "The paper score in the list",
+     "ms": 578,
+     "shot": "screenshots/signed-in/09-paper-saved-1280.png"
+    },
+    {
+     "id": "profile",
+     "label": "Your data: the \"about you\" profile",
+     "ms": 460,
+     "shot": "screenshots/signed-in/10-profile-1280.png"
+    },
+    {
+     "id": "your-data",
+     "label": "Your data: profile saved, CSV download and deleting",
+     "ms": 491,
+     "shot": "screenshots/signed-in/11-your-data-1280.png"
+    }
+   ],
+   "console_errors": [],
+   "csp_violations": [],
+   "page_errors": [],
+   "failed_requests": [],
+   "failures": [],
+   "notes": [
+    {
+     "saved_message": "Saved to your Google Drive."
+    },
+    {
+     "profile_line": "Your profile: Right knee · born 1981. Edit"
+    }
+   ]
+  },
+  {
+   "width": 390,
+   "steps": [
+    {
+     "id": "home",
+     "label": "The home page (test data)",
+     "path": "/",
+     "query": "?via=synthetic-signed-in",
+     "status": 200,
+     "ms": 140,
+     "nav": {
+      "ttfb": 3,
+      "dom": 130,
+      "load": 136
+     },
+     "title": "My Knee Score | Measure your knee health in five minutes",
+     "shot": "screenshots/signed-in/01-home-390.png"
+    },
+    {
+     "id": "signin-gate",
+     "label": "Before the questions: Continue with Google",
+     "ms": 653,
+     "shot": "screenshots/signed-in/02-signin-gate-390.png"
+    },
+    {
+     "id": "signin-start",
+     "label": "Start the questions",
+     "ms": 540
+    },
+    {
+     "id": "signin-q1",
+     "label": "Question 1: choice b",
+     "ms": 484
+    },
+    {
+     "id": "signin-q2",
+     "label": "Question 2: choice a",
+     "ms": 702
+    },
+    {
+     "id": "signin-q3",
+     "label": "Question 3: choice c",
+     "ms": 700
+    },
+    {
+     "id": "signin-q4",
+     "label": "Question 4: choice b",
+     "ms": 714
+    },
+    {
+     "id": "signin-q5",
+     "label": "Question 5: choice b",
+     "ms": 701
+    },
+    {
+     "id": "signin-q6",
+     "label": "Question 6: choice a",
+     "ms": 701
+    },
+    {
+     "id": "signin-q7",
+     "label": "Question 7: choice c",
+     "ms": 717
+    },
+    {
+     "id": "signin-q8",
+     "label": "Question 8: choice b",
+     "ms": 697
+    },
+    {
+     "id": "signin-q9",
+     "label": "Question 9: choice a",
+     "ms": 703
+    },
+    {
+     "id": "signin-q10",
+     "label": "Question 10: choice b",
+     "ms": 697
+    },
+    {
+     "id": "signin-result",
+     "label": "See my results: saved to your Google Drive",
+     "ms": 591,
+     "shot": "screenshots/signed-in/03-signin-result-390.png"
+    },
+    {
+     "id": "account-menu",
+     "label": "The account menu (top right)",
+     "ms": 974,
+     "shot": "screenshots/signed-in/04-account-menu-390.png"
+    },
+    {
+     "id": "my-area",
+     "label": "My area: latest score and trend (test data)",
+     "path": "/my-scores.html",
+     "query": "?via=synthetic-signed-in",
+     "status": 200,
+     "ms": 86,
+     "nav": {
+      "ttfb": 3,
+      "dom": 79,
+      "load": 83
+     },
+     "title": "My area | My Knee Score",
+     "shot": "screenshots/signed-in/05-my-area-390.png"
+    },
+    {
+     "id": "my-area-list",
+     "label": "My area: your results",
+     "ms": 425,
+     "shot": "screenshots/signed-in/06-my-area-list-390.png"
+    },
+    {
+     "id": "my-area-report",
+     "label": "My area: See the full report",
+     "ms": 653,
+     "shot": "screenshots/signed-in/07-my-area-report-390.png"
+    },
+    {
+     "id": "my-area-report-close",
+     "label": "Close the report",
+     "ms": 335
+    },
+    {
+     "id": "paper-add",
+     "label": "Add a score from before: typed in from a paper test",
+     "ms": 409,
+     "shot": "screenshots/signed-in/08-paper-add-390.png"
+    },
+    {
+     "id": "paper-saved",
+     "label": "The paper score in the list",
+     "ms": 589,
+     "shot": "screenshots/signed-in/09-paper-saved-390.png"
+    },
+    {
+     "id": "profile",
+     "label": "Your data: the \"about you\" profile",
+     "ms": 457,
+     "shot": "screenshots/signed-in/10-profile-390.png"
+    },
+    {
+     "id": "your-data",
+     "label": "Your data: profile saved, CSV download and deleting",
+     "ms": 489,
+     "shot": "screenshots/signed-in/11-your-data-390.png"
+    }
+   ],
+   "console_errors": [],
+   "csp_violations": [],
+   "page_errors": [],
+   "failed_requests": [],
+   "failures": [],
+   "notes": [
+    {
+     "saved_message": "Saved to your Google Drive."
+    },
+    {
+     "profile_line": "Your profile: Right knee · born 1981. Edit"
+    }
+   ]
+  }
+ ],
+ "local": "/home/user/site__health__mykneescore/site/",
+ "test_data": true,
+ "finished": "2026-12-18T16:39:20Z"
+}

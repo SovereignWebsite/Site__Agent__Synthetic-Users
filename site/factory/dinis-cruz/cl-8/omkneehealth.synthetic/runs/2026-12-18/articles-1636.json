@@ -2,7 +2,7 @@
  "journey": "articles",
  "via": "synthetic-articles",
  "base": "https://mykneescore.health.sovereignweb.site/",
- "started": "2026-12-18T16:31:56Z",
+ "started": "2026-12-18T16:36:47Z",
  "agent": "cl-8.omkneehealth.synthetic@dinis",
  "runs": [
   {
@@ -14,11 +14,11 @@
      "path": "/",
      "query": "?via=synthetic-articles",
      "status": 200,
-     "ms": 1243,
+     "ms": 1294,
      "nav": {
-      "ttfb": 93,
-      "dom": 1147,
-      "load": 1240
+      "ttfb": 90,
+      "dom": 1203,
+      "load": 1291
      },
      "title": "My Knee Score | Measure your knee health in five minutes",
      "shot": "screenshots/articles/01-home-1280.png"
@@ -29,11 +29,11 @@
      "path": "/female-knee-score.html",
      "query": "?via=synthetic-articles",
      "status": 200,
-     "ms": 381,
+     "ms": 240,
      "nav": {
-      "ttfb": 150,
-      "dom": 375,
-      "load": 377
+      "ttfb": 88,
+      "dom": 236,
+      "load": 238
      },
      "title": "Female Knee Score | My Knee Score",
      "shot": "screenshots/articles/02-female-1280.png"
@@ -44,11 +44,11 @@
      "path": "/paediatrics.html",
      "query": "?via=synthetic-articles",
      "status": 200,
-     "ms": 437,
+     "ms": 253,
      "nav": {
-      "ttfb": 151,
-      "dom": 431,
-      "load": 433
+      "ttfb": 93,
+      "dom": 244,
+      "load": 248
      },
      "title": "Paediatric knee scores | My Knee Score",
      "shot": "screenshots/articles/03-paediatrics-1280.png"
@@ -59,11 +59,11 @@
      "path": "/anatomy.html",
      "query": "?via=synthetic-articles",
      "status": 200,
-     "ms": 452,
+     "ms": 369,
      "nav": {
-      "ttfb": 158,
-      "dom": 448,
-      "load": 449
+      "ttfb": 96,
+      "dom": 365,
+      "load": 366
      },
      "title": "Knee Anatomy | My Knee Score",
      "shot": "screenshots/articles/04-anatomy-1280.png"
@@ -74,11 +74,11 @@
      "path": "/track-progress.html",
      "query": "?via=synthetic-articles",
      "status": 200,
-     "ms": 251,
+     "ms": 257,
      "nav": {
-      "ttfb": 86,
-      "dom": 245,
-      "load": 247
+      "ttfb": 90,
+      "dom": 248,
+      "load": 251
      },
      "title": "Track your progress | My Knee Score",
      "shot": "screenshots/articles/05-track-progress-1280.png"
@@ -89,11 +89,11 @@
      "path": "/advanced/index.html",
      "query": "?via=synthetic-articles",
      "status": 200,
-     "ms": 520,
+     "ms": 480,
      "nav": {
-      "ttfb": 134,
-      "dom": 515,
-      "load": 517
+      "ttfb": 90,
+      "dom": 475,
+      "load": 476
      },
      "title": "Advanced knee scores | My Knee Score",
      "shot": "screenshots/articles/06-advanced-1280.png"
@@ -104,11 +104,11 @@
      "path": "/advanced/ikdc.html",
      "query": "?via=synthetic-articles",
      "status": 200,
-     "ms": 517,
+     "ms": 532,
      "nav": {
-      "ttfb": 117,
-      "dom": 512,
-      "load": 513
+      "ttfb": 98,
+      "dom": 528,
+      "load": 529
      },
      "title": "IKDC | International Knee Documentation Committee Subjective Knee Evaluation Form | My Knee Score",
      "shot": "screenshots/articles/07-advanced-one-1280.png"
@@ -130,11 +130,11 @@
      "path": "/",
      "query": "?via=synthetic-articles",
      "status": 200,
-     "ms": 1353,
+     "ms": 1200,
      "nav": {
-      "ttfb": 90,
-      "dom": 1257,
-      "load": 1349
+      "ttfb": 89,
+      "dom": 1104,
+      "load": 1196
      },
      "title": "My Knee Score | Measure your knee health in five minutes",
      "shot": "screenshots/articles/01-home-390.png"
@@ -145,11 +145,11 @@
      "path": "/female-knee-score.html",
      "query": "?via=synthetic-articles",
      "status": 200,
-     "ms": 247,
+     "ms": 266,
      "nav": {
-      "ttfb": 99,
-      "dom": 242,
-      "load": 243
+      "ttfb": 80,
+      "dom": 262,
+      "load": 263
      },
      "title": "Female Knee Score | My Knee Score",
      "shot": "screenshots/articles/02-female-390.png"
@@ -160,11 +160,11 @@
      "path": "/paediatrics.html",
      "query": "?via=synthetic-articles",
      "status": 200,
-     "ms": 270,
+     "ms": 437,
      "nav": {
-      "ttfb": 102,
-      "dom": 265,
-      "load": 266
+      "ttfb": 189,
+      "dom": 433,
+      "load": 434
      },
      "title": "Paediatric knee scores | My Knee Score",
      "shot": "screenshots/articles/03-paediatrics-390.png"
@@ -175,11 +175,11 @@
      "path": "/anatomy.html",
      "query": "?via=synthetic-articles",
      "status": 200,
-     "ms": 392,
+     "ms": 455,
      "nav": {
-      "ttfb": 114,
-      "dom": 386,
-      "load": 388
+      "ttfb": 176,
+      "dom": 451,
+      "load": 452
      },
      "title": "Knee Anatomy | My Knee Score",
      "shot": "screenshots/articles/04-anatomy-390.png"
@@ -190,11 +190,11 @@
      "path": "/track-progress.html",
      "query": "?via=synthetic-articles",
      "status": 200,
-     "ms": 256,
+     "ms": 321,
      "nav": {
-      "ttfb": 89,
-      "dom": 250,
-      "load": 252
+      "ttfb": 133,
+      "dom": 317,
+      "load": 318
      },
      "title": "Track your progress | My Knee Score",
      "shot": "screenshots/articles/05-track-progress-390.png"
@@ -205,11 +205,11 @@
      "path": "/advanced/index.html",
      "query": "?via=synthetic-articles",
      "status": 200,
-     "ms": 653,
+     "ms": 575,
      "nav": {
-      "ttfb": 199,
-      "dom": 649,
-      "load": 650
+      "ttfb": 137,
+      "dom": 570,
+      "load": 572
      },
      "title": "Advanced knee scores | My Knee Score",
      "shot": "screenshots/articles/06-advanced-390.png"
@@ -220,11 +220,11 @@
      "path": "/advanced/ikdc.html",
      "query": "?via=synthetic-articles",
      "status": 200,
-     "ms": 520,
+     "ms": 619,
      "nav": {
-      "ttfb": 88,
-      "dom": 516,
-      "load": 517
+      "ttfb": 98,
+      "dom": 615,
+      "load": 617
      },
      "title": "IKDC | International Knee Documentation Committee Subjective Knee Evaluation Form | My Knee Score",
      "shot": "screenshots/articles/07-advanced-one-390.png"
@@ -238,5 +238,5 @@
    "notes": []
   }
  ],
- "finished": "2026-12-18T16:33:26Z"
+ "finished": "2026-12-18T16:38:17Z"
 }

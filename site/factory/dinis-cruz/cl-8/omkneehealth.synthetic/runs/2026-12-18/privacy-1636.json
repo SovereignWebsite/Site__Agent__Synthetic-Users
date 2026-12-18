@@ -2,7 +2,7 @@
  "journey": "privacy",
  "via": "synthetic-privacy",
  "base": "https://mykneescore.health.sovereignweb.site/",
- "started": "2026-12-18T16:31:56Z",
+ "started": "2026-12-18T16:36:47Z",
  "agent": "cl-8.omkneehealth.synthetic@dinis",
  "runs": [
   {
@@ -14,11 +14,11 @@
      "path": "/privacy.html",
      "query": "?via=synthetic-privacy",
      "status": 200,
-     "ms": 654,
+     "ms": 772,
      "nav": {
-      "ttfb": 142,
-      "dom": 573,
-      "load": 649
+      "ttfb": 175,
+      "dom": 634,
+      "load": 770
      },
      "title": "Privacy | My Knee Score",
      "shot": "screenshots/privacy/01-privacy-1280.png"
@@ -26,25 +26,25 @@
     {
      "id": "privacy-counting",
      "label": "Privacy: counting visits",
-     "ms": 442,
+     "ms": 451,
      "shot": "screenshots/privacy/02-privacy-counting-1280.png"
     },
     {
      "id": "sent-open",
      "label": "What this page sent (footer)",
-     "ms": 836,
+     "ms": 863,
      "shot": "screenshots/privacy/03-sent-open-1280.png"
     },
     {
      "id": "sent-pause",
      "label": "Pause counting",
-     "ms": 648,
+     "ms": 620,
      "shot": "screenshots/privacy/04-sent-pause-1280.png"
     },
     {
      "id": "sent-resume",
      "label": "Counting on again",
-     "ms": 624,
+     "ms": 630,
      "shot": "screenshots/privacy/05-sent-resume-1280.png"
     }
    ],
@@ -64,11 +64,11 @@
      "path": "/privacy.html",
      "query": "?via=synthetic-privacy",
      "status": 200,
-     "ms": 504,
+     "ms": 577,
      "nav": {
-      "ttfb": 93,
-      "dom": 360,
-      "load": 498
+      "ttfb": 168,
+      "dom": 570,
+      "load": 573
      },
      "title": "Privacy | My Knee Score",
      "shot": "screenshots/privacy/01-privacy-390.png"
@@ -76,25 +76,25 @@
     {
      "id": "privacy-counting",
      "label": "Privacy: counting visits",
-     "ms": 473,
+     "ms": 448,
      "shot": "screenshots/privacy/02-privacy-counting-390.png"
     },
     {
      "id": "sent-open",
      "label": "What this page sent (footer)",
-     "ms": 847,
+     "ms": 849,
      "shot": "screenshots/privacy/03-sent-open-390.png"
     },
     {
      "id": "sent-pause",
      "label": "Pause counting",
-     "ms": 631,
+     "ms": 635,
      "shot": "screenshots/privacy/04-sent-pause-390.png"
     },
     {
      "id": "sent-resume",
      "label": "Counting on again",
-     "ms": 646,
+     "ms": 632,
      "shot": "screenshots/privacy/05-sent-resume-390.png"
     }
    ],
@@ -106,5 +106,5 @@
    "notes": []
   }
  ],
- "finished": "2026-12-18T16:33:36Z"
+ "finished": "2026-12-18T16:38:27Z"
 }
