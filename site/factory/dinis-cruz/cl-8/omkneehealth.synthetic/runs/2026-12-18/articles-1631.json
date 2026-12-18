@@ -1,0 +1,242 @@
+{
+ "journey": "articles",
+ "via": "synthetic-articles",
+ "base": "https://mykneescore.health.sovereignweb.site/",
+ "started": "2026-12-18T16:31:56Z",
+ "agent": "cl-8.omkneehealth.synthetic@dinis",
+ "runs": [
+  {
+   "width": 1280,
+   "steps": [
+    {
+     "id": "home",
+     "label": "The home page, where the articles are linked",
+     "path": "/",
+     "query": "?via=synthetic-articles",
+     "status": 200,
+     "ms": 1243,
+     "nav": {
+      "ttfb": 93,
+      "dom": 1147,
+      "load": 1240
+     },
+     "title": "My Knee Score | Measure your knee health in five minutes",
+     "shot": "screenshots/articles/01-home-1280.png"
+    },
+    {
+     "id": "female",
+     "label": "Article: Female Knee Score",
+     "path": "/female-knee-score.html",
+     "query": "?via=synthetic-articles",
+     "status": 200,
+     "ms": 381,
+     "nav": {
+      "ttfb": 150,
+      "dom": 375,
+      "load": 377
+     },
+     "title": "Female Knee Score | My Knee Score",
+     "shot": "screenshots/articles/02-female-1280.png"
+    },
+    {
+     "id": "paediatrics",
+     "label": "Article: Paediatrics",
+     "path": "/paediatrics.html",
+     "query": "?via=synthetic-articles",
+     "status": 200,
+     "ms": 437,
+     "nav": {
+      "ttfb": 151,
+      "dom": 431,
+      "load": 433
+     },
+     "title": "Paediatric knee scores | My Knee Score",
+     "shot": "screenshots/articles/03-paediatrics-1280.png"
+    },
+    {
+     "id": "anatomy",
+     "label": "Article: Knee anatomy",
+     "path": "/anatomy.html",
+     "query": "?via=synthetic-articles",
+     "status": 200,
+     "ms": 452,
+     "nav": {
+      "ttfb": 158,
+      "dom": 448,
+      "load": 449
+     },
+     "title": "Knee Anatomy | My Knee Score",
+     "shot": "screenshots/articles/04-anatomy-1280.png"
+    },
+    {
+     "id": "track-progress",
+     "label": "Article: Track progress and the score guide",
+     "path": "/track-progress.html",
+     "query": "?via=synthetic-articles",
+     "status": 200,
+     "ms": 251,
+     "nav": {
+      "ttfb": 86,
+      "dom": 245,
+      "load": 247
+     },
+     "title": "Track your progress | My Knee Score",
+     "shot": "screenshots/articles/05-track-progress-1280.png"
+    },
+    {
+     "id": "advanced",
+     "label": "The advanced hub: further questionnaires",
+     "path": "/advanced/index.html",
+     "query": "?via=synthetic-articles",
+     "status": 200,
+     "ms": 520,
+     "nav": {
+      "ttfb": 134,
+      "dom": 515,
+      "load": 517
+     },
+     "title": "Advanced knee scores | My Knee Score",
+     "shot": "screenshots/articles/06-advanced-1280.png"
+    },
+    {
+     "id": "advanced-one",
+     "label": "One advanced questionnaire",
+     "path": "/advanced/ikdc.html",
+     "query": "?via=synthetic-articles",
+     "status": 200,
+     "ms": 517,
+     "nav": {
+      "ttfb": 117,
+      "dom": 512,
+      "load": 513
+     },
+     "title": "IKDC | International Knee Documentation Committee Subjective Knee Evaluation Form | My Knee Score",
+     "shot": "screenshots/articles/07-advanced-one-1280.png"
+    }
+   ],
+   "console_errors": [],
+   "csp_violations": [],
+   "page_errors": [],
+   "failed_requests": [],
+   "failures": [],
+   "notes": []
+  },
+  {
+   "width": 390,
+   "steps": [
+    {
+     "id": "home",
+     "label": "The home page, where the articles are linked",
+     "path": "/",
+     "query": "?via=synthetic-articles",
+     "status": 200,
+     "ms": 1353,
+     "nav": {
+      "ttfb": 90,
+      "dom": 1257,
+      "load": 1349
+     },
+     "title": "My Knee Score | Measure your knee health in five minutes",
+     "shot": "screenshots/articles/01-home-390.png"
+    },
+    {
+     "id": "female",
+     "label": "Article: Female Knee Score",
+     "path": "/female-knee-score.html",
+     "query": "?via=synthetic-articles",
+     "status": 200,
+     "ms": 247,
+     "nav": {
+      "ttfb": 99,
+      "dom": 242,
+      "load": 243
+     },
+     "title": "Female Knee Score | My Knee Score",
+     "shot": "screenshots/articles/02-female-390.png"
+    },
+    {
+     "id": "paediatrics",
+     "label": "Article: Paediatrics",
+     "path": "/paediatrics.html",
+     "query": "?via=synthetic-articles",
+     "status": 200,
+     "ms": 270,
+     "nav": {
+      "ttfb": 102,
+      "dom": 265,
+      "load": 266
+     },
+     "title": "Paediatric knee scores | My Knee Score",
+     "shot": "screenshots/articles/03-paediatrics-390.png"
+    },
+    {
+     "id": "anatomy",
+     "label": "Article: Knee anatomy",
+     "path": "/anatomy.html",
+     "query": "?via=synthetic-articles",
+     "status": 200,
+     "ms": 392,
+     "nav": {
+      "ttfb": 114,
+      "dom": 386,
+      "load": 388
+     },
+     "title": "Knee Anatomy | My Knee Score",
+     "shot": "screenshots/articles/04-anatomy-390.png"
+    },
+    {
+     "id": "track-progress",
+     "label": "Article: Track progress and the score guide",
+     "path": "/track-progress.html",
+     "query": "?via=synthetic-articles",
+     "status": 200,
+     "ms": 256,
+     "nav": {
+      "ttfb": 89,
+      "dom": 250,
+      "load": 252
+     },
+     "title": "Track your progress | My Knee Score",
+     "shot": "screenshots/articles/05-track-progress-390.png"
+    },
+    {
+     "id": "advanced",
+     "label": "The advanced hub: further questionnaires",
+     "path": "/advanced/index.html",
+     "query": "?via=synthetic-articles",
+     "status": 200,
+     "ms": 653,
+     "nav": {
+      "ttfb": 199,
+      "dom": 649,
+      "load": 650
+     },
+     "title": "Advanced knee scores | My Knee Score",
+     "shot": "screenshots/articles/06-advanced-390.png"
+    },
+    {
+     "id": "advanced-one",
+     "label": "One advanced questionnaire",
+     "path": "/advanced/ikdc.html",
+     "query": "?via=synthetic-articles",
+     "status": 200,
+     "ms": 520,
+     "nav": {
+      "ttfb": 88,
+      "dom": 516,
+      "load": 517
+     },
+     "title": "IKDC | International Knee Documentation Committee Subjective Knee Evaluation Form | My Knee Score",
+     "shot": "screenshots/articles/07-advanced-one-390.png"
+    }
+   ],
+   "console_errors": [],
+   "csp_violations": [],
+   "page_errors": [],
+   "failed_requests": [],
+   "failures": [],
+   "notes": []
+  }
+ ],
+ "finished": "2026-12-18T16:33:26Z"
+}

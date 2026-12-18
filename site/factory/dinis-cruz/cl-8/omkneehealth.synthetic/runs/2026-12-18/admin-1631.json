@@ -1,0 +1,256 @@
+{
+ "journey": "admin",
+ "via": "synthetic-admin",
+ "base": "https://mykneescore.health.sovereignweb.site/",
+ "started": "2026-12-18T16:31:56Z",
+ "agent": "cl-8.omkneehealth.synthetic@dinis",
+ "runs": [
+  {
+   "width": 1280,
+   "steps": [
+    {
+     "id": "admin",
+     "label": "Admin: how this site was made",
+     "path": "/admin/",
+     "query": "?via=synthetic-admin",
+     "status": 200,
+     "ms": 416,
+     "nav": {
+      "ttfb": 230,
+      "dom": 244,
+      "load": 414
+     },
+     "title": "How this site was made: My Knee Score",
+     "shot": "screenshots/admin/01-admin-1280.png"
+    },
+    {
+     "id": "admin-changes",
+     "label": "Admin: change control (release notes)",
+     "path": "/admin/changes/",
+     "query": "?via=synthetic-admin",
+     "status": 200,
+     "ms": 383,
+     "nav": {
+      "ttfb": 172,
+      "dom": 380,
+      "load": 380
+     },
+     "title": "Change control: My Knee Score",
+     "shot": "screenshots/admin/02-admin-changes-1280.png"
+    },
+    {
+     "id": "admin-requests",
+     "label": "Admin: Requests to Google",
+     "path": "/admin/requests.html",
+     "query": "?via=synthetic-admin",
+     "status": 200,
+     "ms": 573,
+     "nav": {
+      "ttfb": 137,
+      "dom": 569,
+      "load": 570
+     },
+     "title": "Requests to Google: My Knee Score",
+     "shot": "screenshots/admin/03-admin-requests-1280.png"
+    },
+    {
+     "id": "debug-home",
+     "label": "Debug mode for one page load (?debug=on)",
+     "path": "/",
+     "query": "?debug=on&via=synthetic-admin",
+     "status": 200,
+     "ms": 1279,
+     "nav": {
+      "ttfb": 134,
+      "dom": 1146,
+      "load": 1274
+     },
+     "title": "My Knee Score | Measure your knee health in five minutes",
+     "shot": "screenshots/admin/04-debug-home-1280.png"
+    },
+    {
+     "id": "debug-test",
+     "label": "Debug mode: start the test, the panel lists the calls",
+     "ms": 873
+    },
+    {
+     "id": "debug-panel",
+     "label": "Debug mode: open the Debug panel",
+     "ms": 844,
+     "shot": "screenshots/admin/05-debug-panel-1280.png"
+    },
+    {
+     "id": "debug-my-area",
+     "label": "Debug mode on My area, signed out",
+     "path": "/my-scores.html",
+     "query": "?debug=on&via=synthetic-admin",
+     "status": 200,
+     "ms": 520,
+     "nav": {
+      "ttfb": 89,
+      "dom": 514,
+      "load": 517
+     },
+     "title": "My area | My Knee Score",
+     "shot": "screenshots/admin/06-debug-my-area-1280.png"
+    }
+   ],
+   "console_errors": [
+    {
+     "step": "debug-test",
+     "text": "Applying inline style violates the following Content Security Policy directive 'style-src 'self''. Either the 'unsafe-inline' keyword, a hash ('sha256-88QphsXJQwxKP9xXR175ZSMzpaq6Swzj9u3QQ+G2Wig='), or a nonce ('nonce-...') is required to enable inline execution. The action has been blocked."
+    },
+    {
+     "step": "debug-my-area",
+     "text": "Applying inline style violates the following Content Security Policy directive 'style-src 'self''. Either the 'unsafe-inline' keyword, a hash ('sha256-88QphsXJQwxKP9xXR175ZSMzpaq6Swzj9u3QQ+G2Wig='), or a nonce ('nonce-...') is required to enable inline execution. The action has been blocked."
+    }
+   ],
+   "csp_violations": [
+    {
+     "step": "debug-test",
+     "directive": "style-src-elem",
+     "source": "https://accounts.google.com/gsi/client",
+     "line": 446,
+     "column": 9260,
+     "sample": ""
+    },
+    {
+     "step": "debug-my-area",
+     "directive": "style-src-elem",
+     "source": "https://accounts.google.com/gsi/client",
+     "line": 446,
+     "column": 9260,
+     "sample": ""
+    }
+   ],
+   "page_errors": [],
+   "failed_requests": [],
+   "failures": [],
+   "notes": []
+  },
+  {
+   "width": 390,
+   "steps": [
+    {
+     "id": "admin",
+     "label": "Admin: how this site was made",
+     "path": "/admin/",
+     "query": "?via=synthetic-admin",
+     "status": 200,
+     "ms": 376,
+     "nav": {
+      "ttfb": 149,
+      "dom": 188,
+      "load": 373
+     },
+     "title": "How this site was made: My Knee Score",
+     "shot": "screenshots/admin/01-admin-390.png"
+    },
+    {
+     "id": "admin-changes",
+     "label": "Admin: change control (release notes)",
+     "path": "/admin/changes/",
+     "query": "?via=synthetic-admin",
+     "status": 200,
+     "ms": 356,
+     "nav": {
+      "ttfb": 135,
+      "dom": 353,
+      "load": 353
+     },
+     "title": "Change control: My Knee Score",
+     "shot": "screenshots/admin/02-admin-changes-390.png"
+    },
+    {
+     "id": "admin-requests",
+     "label": "Admin: Requests to Google",
+     "path": "/admin/requests.html",
+     "query": "?via=synthetic-admin",
+     "status": 200,
+     "ms": 465,
+     "nav": {
+      "ttfb": 140,
+      "dom": 462,
+      "load": 462
+     },
+     "title": "Requests to Google: My Knee Score",
+     "shot": "screenshots/admin/03-admin-requests-390.png"
+    },
+    {
+     "id": "debug-home",
+     "label": "Debug mode for one page load (?debug=on)",
+     "path": "/",
+     "query": "?debug=on&via=synthetic-admin",
+     "status": 200,
+     "ms": 1225,
+     "nav": {
+      "ttfb": 136,
+      "dom": 1111,
+      "load": 1222
+     },
+     "title": "My Knee Score | Measure your knee health in five minutes",
+     "shot": "screenshots/admin/04-debug-home-390.png"
+    },
+    {
+     "id": "debug-test",
+     "label": "Debug mode: start the test, the panel lists the calls",
+     "ms": 869
+    },
+    {
+     "id": "debug-panel",
+     "label": "Debug mode: open the Debug panel",
+     "ms": 840,
+     "shot": "screenshots/admin/05-debug-panel-390.png"
+    },
+    {
+     "id": "debug-my-area",
+     "label": "Debug mode on My area, signed out",
+     "path": "/my-scores.html",
+     "query": "?debug=on&via=synthetic-admin",
+     "status": 200,
+     "ms": 631,
+     "nav": {
+      "ttfb": 92,
+      "dom": 625,
+      "load": 628
+     },
+     "title": "My area | My Knee Score",
+     "shot": "screenshots/admin/06-debug-my-area-390.png"
+    }
+   ],
+   "console_errors": [
+    {
+     "step": "debug-test",
+     "text": "Applying inline style violates the following Content Security Policy directive 'style-src 'self''. Either the 'unsafe-inline' keyword, a hash ('sha256-88QphsXJQwxKP9xXR175ZSMzpaq6Swzj9u3QQ+G2Wig='), or a nonce ('nonce-...') is required to enable inline execution. The action has been blocked."
+    },
+    {
+     "step": "debug-my-area",
+     "text": "Applying inline style violates the following Content Security Policy directive 'style-src 'self''. Either the 'unsafe-inline' keyword, a hash ('sha256-88QphsXJQwxKP9xXR175ZSMzpaq6Swzj9u3QQ+G2Wig='), or a nonce ('nonce-...') is required to enable inline execution. The action has been blocked."
+    }
+   ],
+   "csp_violations": [
+    {
+     "step": "debug-test",
+     "directive": "style-src-elem",
+     "source": "https://accounts.google.com/gsi/client",
+     "line": 444,
+     "column": 9260,
+     "sample": ""
+    },
+    {
+     "step": "debug-my-area",
+     "directive": "style-src-elem",
+     "source": "https://accounts.google.com/gsi/client",
+     "line": 444,
+     "column": 9260,
+     "sample": ""
+    }
+   ],
+   "page_errors": [],
+   "failed_requests": [],
+   "failures": [],
+   "notes": []
+  }
+ ],
+ "finished": "2026-12-18T16:33:56Z"
+}

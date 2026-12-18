@@ -1,0 +1,110 @@
+{
+ "journey": "privacy",
+ "via": "synthetic-privacy",
+ "base": "https://mykneescore.health.sovereignweb.site/",
+ "started": "2026-12-18T16:31:56Z",
+ "agent": "cl-8.omkneehealth.synthetic@dinis",
+ "runs": [
+  {
+   "width": 1280,
+   "steps": [
+    {
+     "id": "privacy",
+     "label": "The privacy page",
+     "path": "/privacy.html",
+     "query": "?via=synthetic-privacy",
+     "status": 200,
+     "ms": 654,
+     "nav": {
+      "ttfb": 142,
+      "dom": 573,
+      "load": 649
+     },
+     "title": "Privacy | My Knee Score",
+     "shot": "screenshots/privacy/01-privacy-1280.png"
+    },
+    {
+     "id": "privacy-counting",
+     "label": "Privacy: counting visits",
+     "ms": 442,
+     "shot": "screenshots/privacy/02-privacy-counting-1280.png"
+    },
+    {
+     "id": "sent-open",
+     "label": "What this page sent (footer)",
+     "ms": 836,
+     "shot": "screenshots/privacy/03-sent-open-1280.png"
+    },
+    {
+     "id": "sent-pause",
+     "label": "Pause counting",
+     "ms": 648,
+     "shot": "screenshots/privacy/04-sent-pause-1280.png"
+    },
+    {
+     "id": "sent-resume",
+     "label": "Counting on again",
+     "ms": 624,
+     "shot": "screenshots/privacy/05-sent-resume-1280.png"
+    }
+   ],
+   "console_errors": [],
+   "csp_violations": [],
+   "page_errors": [],
+   "failed_requests": [],
+   "failures": [],
+   "notes": []
+  },
+  {
+   "width": 390,
+   "steps": [
+    {
+     "id": "privacy",
+     "label": "The privacy page",
+     "path": "/privacy.html",
+     "query": "?via=synthetic-privacy",
+     "status": 200,
+     "ms": 504,
+     "nav": {
+      "ttfb": 93,
+      "dom": 360,
+      "load": 498
+     },
+     "title": "Privacy | My Knee Score",
+     "shot": "screenshots/privacy/01-privacy-390.png"
+    },
+    {
+     "id": "privacy-counting",
+     "label": "Privacy: counting visits",
+     "ms": 473,
+     "shot": "screenshots/privacy/02-privacy-counting-390.png"
+    },
+    {
+     "id": "sent-open",
+     "label": "What this page sent (footer)",
+     "ms": 847,
+     "shot": "screenshots/privacy/03-sent-open-390.png"
+    },
+    {
+     "id": "sent-pause",
+     "label": "Pause counting",
+     "ms": 631,
+     "shot": "screenshots/privacy/04-sent-pause-390.png"
+    },
+    {
+     "id": "sent-resume",
+     "label": "Counting on again",
+     "ms": 646,
+     "shot": "screenshots/privacy/05-sent-resume-390.png"
+    }
+   ],
+   "console_errors": [],
+   "csp_violations": [],
+   "page_errors": [],
+   "failed_requests": [],
+   "failures": [],
+   "notes": []
+  }
+ ],
+ "finished": "2026-12-18T16:33:36Z"
+}
