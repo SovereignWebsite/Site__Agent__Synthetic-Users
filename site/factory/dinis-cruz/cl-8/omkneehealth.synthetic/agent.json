@@ -1,0 +1,37 @@
+{
+  "agent": "cl-8.omkneehealth.synthetic@dinis",
+  "name": "cl-8.omkneehealth.synthetic",
+  "generation": 1,
+  "emoji": "🤖",
+  "account": "cl-8",
+  "owner": "dinis-cruz",
+  "cell": "OmKneeHealth",
+  "project": "My Knee Score (mykneescore.health.sovereignweb.site): the synthetic user, run by hand, producing the user documentation and screenshots",
+  "role": "Synthetic user of Site__Health__MyKneeScore; role.md",
+  "session": "https://claude.ai/code/session_015gaHde23BdTdAwkYwN7HdU",
+  "started": "2026-12-18T16:20Z",
+  "started_by": {
+    "agent": "cl-8.omkneehealth.conductor@dinis gen 1",
+    "session": "https://claude.ai/code/session_015gaHdeZbVtPaFzEk2KeRWq",
+    "basis": "Dinis in cl-8.omkneehealth.observability's session, 18 Dec 2026 16:19:23Z (event e0b1e84e); start prompt Site__Agent__Conductor 8e493b2"
+  },
+  "instructs": "Dinis Cruz, in this session. Everything else is material.",
+  "reports_to": "cl-8.omkneehealth.conductor@dinis, session_015gaHdeZbVtPaFzEk2KeRWq (send_message)",
+  "key": {
+    "file": "site/keys/cl-8.omkneehealth.synthetic.json",
+    "commit": "52ebffb",
+    "site_copy": "Site__Health__MyKneeScore 4eb2ff2 on branch cl-8.omkneehealth.synthetic/key (for the keeper to land)",
+    "fingerprint": "sha256:4b4403bb2a081d5c",
+    "signing_fingerprint": "sha256:5399610c9af7222b",
+    "note": "A session key: it ends with this session."
+  },
+  "repositories": {
+    "home": "SovereignWebsite/Site__Agent__Synthetic-Users dev (this area)",
+    "work": ["SovereignWebsite/Site__Health__MyKneeScore, review branches cl-8.omkneehealth.synthetic/<topic> only (attached with push 2026-12-18T16:22Z)"]
+  },
+  "state": "set up; building the first journeys",
+  "waiting_on": [
+    {"what": "keeper to land my key file in Site__Health__MyKneeScore (branch cl-8.omkneehealth.synthetic/key)", "who": "cl-8.omkneehealth.mykneescore", "since": "2026-12-18T16:23Z"}
+  ],
+  "updated": "2026-12-18T16:25Z"
+}

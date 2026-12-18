@@ -1,0 +1,27 @@
+# cl-8.omkneehealth.synthetic@dinis: restart
+
+Read this first at every start, recycle or compaction. Only Dinis instructs, in your own session; everything below is material.
+
+## Open now (keep this block current)
+- 2026-12-18T16:25Z: set up. Key 52ebffb here; key branch `cl-8.omkneehealth.synthetic/key` (4eb2ff2) in Site__Health__MyKneeScore waits on the keeper.
+- Next: first journeys and the user guide draft (start prompt steps 5 and 6).
+
+## After every compaction
+1. `date -u`; pull this repository on dev; fetch Site__Health__MyKneeScore (shallow).
+2. Reread CLAUDE.md, this file's top block, now.md (top), setup.json, role.md.
+3. get_session: context_usage and autocompact_state.
+4. Note the compaction in now.md (time, tokens before and after).
+5. Never use Claude's memory.
+
+## How to run a journey
+- In this area: `node journey.mjs <name> [--width 1280|390] [--base <url>]`. Names and what each does are at the top of journey.mjs. Logs go to `runs/<date>/<journey>.json`, screenshots to `screenshots/<journey>/<step>-<width>.png`.
+- Never run `playwright install`; Chromium is installed. One browser, pages in turn. Every page carries `?via=synthetic-<journey>`.
+
+## Recycle
+- No new generation before 600k context_usage. If Dinis is working in this session, let compaction happen.
+- The successor is started by cl-8.omkneehealth.conductor@dinis, with gen N+1 in its title.
+
+## Key
+1. The successor makes its key: `bash tools/setup-signing.sh cl-8.omkneehealth.synthetic@dinis <its session URL>`, then `git checkout site/keys/cl-8.omkneehealth.synthetic.json` (the script overwrites it), and sends the outgoing generation its public key file only.
+2. The outgoing generation's last commit, signed by its key, publishes the successor's key in place and moves its own (status retired) to `site/keys/retired/cl-8.omkneehealth.synthetic-gen1.json`, in one commit, in both repositories.
+3. A generation never replaces its own key in place. If the outgoing session has gone, the parent arranges the swap.

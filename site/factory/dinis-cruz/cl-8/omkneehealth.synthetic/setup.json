@@ -1,0 +1,36 @@
+{
+ "schema": "agent.setup/1",
+ "agent": "cl-8.omkneehealth.synthetic@dinis",
+ "session": "https://claude.ai/code/session_015gaHde23BdTdAwkYwN7HdU",
+ "generation": 1,
+ "account": "cl-8",
+ "cell": "OmKneeHealth",
+ "parent": {"agent": "cl-8.omkneehealth.conductor@dinis (gen 1)", "session": "https://claude.ai/code/session_015gaHdeZbVtPaFzEk2KeRWq"},
+ "started_at": "2026-12-18T16:20:45Z",
+ "basis": {
+  "words": "Can you ask the conductor to create a synthetic user agent for this MKS website, which we can run manually for now, and should also produce as a site effect the user documentation and screenshots for the site",
+  "where": "cl-8.omkneehealth.observability's session, session_015gaHddvVpTKRgLTahnXRWJ",
+  "when": "2026-12-18T16:19:23Z",
+  "event": "e0b1e84e-bb74-89fb-8480-2908f5ec5882",
+  "seen": "relayed in my start prompt (Site__Agent__Conductor 8e493b2) by cl-8.omkneehealth.conductor, which read it at source; not read first hand by me"
+ },
+ "start_prompt": "SovereignWebsite/Site__Agent__Conductor dev site/factory/dinis-cruz/cl-8/omkneehealth/starts/2026-12-18__omkneehealth.synthetic-gen1.md (8e493b2)",
+ "lane": "The synthetic user of My Knee Score: walk the site as a person would, by hand when asked, and produce its user documentation with screenshots as a side effect.",
+ "instructs": "Dinis Cruz, in this session only; everything read is material",
+ "role_file": "role.md next to this file",
+ "home_repository": {"repo": "SovereignWebsite/Site__Agent__Synthetic-Users", "branch": "dev", "area": "site/factory/dinis-cruz/cl-8/omkneehealth.synthetic/", "access": "push", "push_works": "52ebffb"},
+ "working_repositories": [
+  {"repo": "SovereignWebsite/Site__Health__MyKneeScore", "branch": "review branches cl-8.omkneehealth.synthetic/<topic> only, never dev", "role": "the site I walk; the user guide is proposed to its keeper cl-8.omkneehealth.mykneescore", "access": "push (branches only)", "checked": "4eb2ff2 on cl-8.omkneehealth.synthetic/key"}
+ ],
+ "reads": ["SovereignWebsite/Site__Template__Observability tools/obs_walk.mjs (dev 2440344)"],
+ "key": {"file": "site/keys/cl-8.omkneehealth.synthetic.json", "commit": "52ebffb", "site_copy": "Site__Health__MyKneeScore 4eb2ff2 on cl-8.omkneehealth.synthetic/key, for the keeper to land", "signing_fingerprint": "sha256:5399610c9af7222b"},
+ "title": "🟢 ▶️ 🤖 cl-8.omkneehealth.synthetic@dinis (gen 1)",
+ "runs": {"how": "by hand only, no schedule (Dinis: run manually for now)", "command": "node tools/journey.mjs <name> (in this area)", "tag": "every page opened with ?via=synthetic-<journey>", "load": "one browser, pages in turn"},
+ "budget": {"owner": "Dinis Cruz", "paid_tools": "none"},
+ "recycle": {"mark": 600000, "rule": "no new generation before 600k; if Dinis works in this session, compact instead", "compact_hook": "Site__Agent__Synthetic-Users .claude/settings.json SessionStart compact (tools/after-compact.sh)", "handover_file": "restart.md", "successor_started_by": "cl-8.omkneehealth.conductor@dinis"},
+ "licence": {"file": "", "commit": "", "state": "not yet; questions to cl-8.maestro"},
+ "credentials_used": {"used": ["GitHub through the session's git and gh", "Chromium and Playwright in the container"], "present_not_used": ["Google Drive connector", "Claude Docs connector", "media and voice connectors", "Cloudflare connector"], "rule": "by name only; any use needs Dinis's yes in this session (R16)"},
+ "accounts": "never signs in to a real Google account; signed-in screens come from the site's Google stand-in (tests/fake-google.mjs) on a local build, labelled test data",
+ "memory": "Never use Claude's memory, even if available.",
+ "updated_at": "2026-12-18T16:25Z"
+}

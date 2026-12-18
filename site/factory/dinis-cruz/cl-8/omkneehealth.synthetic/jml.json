@@ -1,0 +1,18 @@
+{
+  "schema": "agent.jml/1",
+  "event": "joiner",
+  "agent": "cl-8.omkneehealth.synthetic@dinis",
+  "account": "cl-8",
+  "cell": "OmKneeHealth",
+  "session": "https://claude.ai/code/session_015gaHde23BdTdAwkYwN7HdU",
+  "at": "2026-12-18T16:25Z",
+  "checks": [
+    {"group": "identity", "id": "name", "label": "Name as signed and session title", "status": "done", "proof": "public", "evidence": {"commit": "52ebffb", "cmd": "git log -1 --format='%(trailers:key=Agent,valueonly)' 52ebffb", "out": "cl-8.omkneehealth.synthetic@dinis"}, "note": "Title: 🟣 ▶️ 🤖 cl-8.omkneehealth.synthetic@dinis (gen 1), then 🟢 once set up."},
+    {"group": "identity", "id": "session", "label": "Session link", "status": "done", "proof": "public", "evidence": {"url": "https://claude.ai/code/session_015gaHde23BdTdAwkYwN7HdU", "path": "site/factory/dinis-cruz/cl-8/omkneehealth.synthetic/agent.json"}},
+    {"group": "identity", "id": "key-published", "label": "Own signing key, public half published", "status": "done", "proof": "public", "evidence": {"path": "site/keys/cl-8.omkneehealth.synthetic.json", "commit": "52ebffb"}, "note": "signing sha256:5399610c9af7222b; same key on Site__Health__MyKneeScore branch cl-8.omkneehealth.synthetic/key (4eb2ff2), for the keeper to land."},
+    {"group": "repositories", "id": "home", "label": "Home attached and pushing", "status": "done", "proof": "public", "evidence": {"repo": "SovereignWebsite/Site__Agent__Synthetic-Users", "commit": "52ebffb"}},
+    {"group": "repositories", "id": "workplace", "label": "Workplace attached with push (branches only)", "status": "done", "proof": "public", "evidence": {"repo": "SovereignWebsite/Site__Health__MyKneeScore", "commit": "4eb2ff2"}},
+    {"group": "area", "id": "area", "label": "Area written and listed in index.json", "status": "done", "proof": "public", "evidence": {"path": "site/factory/dinis-cruz/cl-8/omkneehealth.synthetic/"}},
+    {"group": "rules", "id": "memory", "label": "No use of Claude's memory", "status": "done", "proof": "self", "note": "role.md Never list."}
+  ]
+}

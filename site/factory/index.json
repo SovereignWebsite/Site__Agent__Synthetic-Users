@@ -8,6 +8,10 @@
         {
           "name": "cl-8.programme.synthetic@dinis",
           "agent_json": "dinis-cruz/cl-8/programme-synthetic/agent.json"
+        },
+        {
+          "name": "cl-8.omkneehealth.synthetic@dinis",
+          "agent_json": "dinis-cruz/cl-8/omkneehealth.synthetic/agent.json"
         }
       ]
     }
