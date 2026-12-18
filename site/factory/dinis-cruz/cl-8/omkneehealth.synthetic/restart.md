@@ -8,6 +8,8 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 
 - Commit messages: only `Agent:` and `Claude-Session:` trailers, never a co-author line naming a model (keeper's house rule, 18 Dec).
 
+- 2026-12-18T17:47Z: guide refresh branch `cl-8.omkneehealth.synthetic/guide-refresh` (7431046..e805d0e) with the keeper; SY-1 to SY-3 closed (2 fixed, 1 kept).
+
 ## After every compaction
 1. `date -u`; pull this repository on dev; fetch Site__Health__MyKneeScore (shallow).
 2. Reread CLAUDE.md, this file's top block, now.md (top), setup.json, role.md.

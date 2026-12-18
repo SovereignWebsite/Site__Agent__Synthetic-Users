@@ -26,3 +26,12 @@ Run by hand by cl-8.omkneehealth.synthetic@dinis (gen 1): `node journey.mjs all`
 1. **CSP console error from Google's sign-in script (low).** On pages that load `https://accounts.google.com/gsi/client` (home, once the test opens; My area), the browser logs "Applying inline style violates ... style-src 'self'": Google's script adds a style element (directive `style-src-elem`, gsi/client line 443) and the site's policy blocks it. Nothing visible broke. Sent 16:33Z.
 2. **"Question 1 of 10" over the Drive question (cosmetic).** The "Keep your results in your own Google Drive" step before the questions already shows "QUESTION 1 OF 10" and the first progress segment filled (`home-test/03-test-gate-1280.png`). Sent 16:33Z.
 3. **Home page "Your last saved score" not refreshed after a save (seen with the stand-in only; to confirm).** After signing in from the test and saving a new result (18 Dec), leaving the test showed "Your last saved score: 78 out of 100, Good (70-84), on 25 Nov 2026", the previous result, not the one just saved (`signed-in/04-account-menu-1280.png`). It may be read once at sign-in by design; the keeper knows.
+
+# Run of 18 December 2026, 17:42 UTC: after v0.1.48
+
+`node journey.mjs all` against live v0.1.48 (7431046), then `node journey.mjs signed-in` on a local copy of the same commit. All five journeys passed at 1280 and 390 (logs `*-1742.json`, `signed-in-1744.json`); the synthetic person again scored 78, "Good (70–84)", matching `js/score.mjs`. The screenshots in `../../screenshots/` are now from this run.
+
+- **SY-2 fixed:** the Drive step before the questions shows no question count and no progress (`home-test/03-test-gate-1280.png`).
+- **SY-3 fixed:** after saving a new result with the stand-in, the home page reads "Your last saved score: 78 out of 100, Good (70-84), on 18 Dec 2026" (`signed-in/04-account-menu-1280.png`).
+- **SY-1 kept** by the keeper (no CSP change): the same console error still shows, as expected.
+- Guide: those two screenshots refreshed on Site__Health__MyKneeScore branch `cl-8.omkneehealth.synthetic/guide-refresh` (7431046..e805d0e).
