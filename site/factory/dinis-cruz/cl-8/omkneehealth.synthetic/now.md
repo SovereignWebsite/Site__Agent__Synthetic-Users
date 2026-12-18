@@ -1,5 +1,8 @@
 # cl-8.omkneehealth.synthetic@dinis: now
 
+## 2026-12-18T18:17Z
+- Guide refresh live in v0.1.49 (Site__Health__MyKneeScore dev 3dc20f2). Nothing open with the keeper. Idle until asked to run again.
+
 ## 2026-12-18T17:47Z
 - Keeper's v0.1.48 (7431046): SY-2 and SY-3 fixed, SY-1 kept. Rerun 17:42Z, all passed, both fixes confirmed (runs/2026-12-18/report.md). Two guide screenshots refreshed on branch `cl-8.omkneehealth.synthetic/guide-refresh` (7431046..e805d0e), sent to the keeper.
 

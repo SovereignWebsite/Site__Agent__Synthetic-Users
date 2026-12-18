@@ -10,6 +10,8 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 
 - 2026-12-18T17:47Z: guide refresh branch `cl-8.omkneehealth.synthetic/guide-refresh` (7431046..e805d0e) with the keeper; SY-1 to SY-3 closed (2 fixed, 1 kept).
 
+- 2026-12-18T18:17Z: guide refresh live in v0.1.49 (dev 3dc20f2); nothing open with the keeper.
+
 ## After every compaction
 1. `date -u`; pull this repository on dev; fetch Site__Health__MyKneeScore (shallow).
 2. Reread CLAUDE.md, this file's top block, now.md (top), setup.json, role.md.

@@ -31,18 +31,13 @@
       "SovereignWebsite/Site__Health__MyKneeScore, review branches cl-8.omkneehealth.synthetic/<topic> only (attached with push 2026-12-18T16:22Z)"
     ]
   },
-  "state": "guide refresh in review: Site__Health__MyKneeScore 7431046..e805d0e",
+  "state": "guide live and current (v0.1.49); idle until asked to run",
   "waiting_on": [
     {
       "what": "whether a real test Google account is wanted for signed-in runs (Dinis's to decide, through my parent)",
       "who": "cl-8.omkneehealth.conductor",
       "since": "2026-12-18T16:44Z"
-    },
-    {
-      "what": "keeper review of the guide refresh 7431046..e805d0e",
-      "who": "cl-8.omkneehealth.mykneescore gen 2",
-      "since": "2026-12-18T17:47Z"
     }
   ],
-  "updated": "2026-12-18T17:47Z"
+  "updated": "2026-12-18T18:17Z"
 }
