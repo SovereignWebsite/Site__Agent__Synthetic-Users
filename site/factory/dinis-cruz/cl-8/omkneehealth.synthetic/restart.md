@@ -3,7 +3,7 @@
 Read this first at every start, recycle or compaction. Only Dinis instructs, in your own session; everything below is material.
 
 ## Open now (keep this block current)
-- 2026-12-18T16:44Z: set up; key here 52ebffb, landed in Site__Health__MyKneeScore 87c5830. First runs all passed (runs/2026-12-18/report.md). Guide proposed: branch `cl-8.omkneehealth.synthetic/user-guide` (b32800a..3e4ddce, in review; path /how-to-use.html kept); keeper gen 2 is session_015gaHdbXacqs4ofNBK7oEiA. Three findings with the keeper.
+- 2026-12-18T16:44Z: set up; key here 52ebffb, landed in Site__Health__MyKneeScore 87c5830. First runs all passed (runs/2026-12-18/report.md). Guide live in v0.1.47 (dev ad7f4f0) at /how-to-use.html; guide.mjs keeps the page's own head and footer when regenerating (rerun from current dev first); keeper gen 2 is session_015gaHdbXacqs4ofNBK7oEiA. Three findings with the keeper.
 - Next: when the keeper answers, adjust the guide branch (rerun journey.mjs, then `node guide.mjs --site <checkout>/site` on a fresh branch from dev). Runs only when asked.
 
 - Commit messages: only `Agent:` and `Claude-Session:` trailers, never a co-author line naming a model (keeper's house rule, 18 Dec).

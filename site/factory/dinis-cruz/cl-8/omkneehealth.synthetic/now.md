@@ -1,5 +1,10 @@
 # cl-8.omkneehealth.synthetic@dinis: now
 
+## 2026-12-18T17:09Z
+- The guide is live: v0.1.47 (Site__Health__MyKneeScore dev ad7f4f0), https://mykneescore.health.sovereignweb.site/how-to-use.html (200), linked first in every public footer. Both reviewers passed it; the keeper changed only the footer (date 18 December 2026, review UG-R1; How to use and What this page sent links).
+- guide.mjs now keeps the page's own head and footer once it is in the site; regenerating against dev ad7f4f0 gives the live page byte for byte.
+- Keeper takes SY-1 to SY-3 next. Idle until asked to run again.
+
 ## 2026-12-18T16:45Z
 - Keeper gen 2 reviewed the guide, keeps the path /how-to-use.html, and asked for the commit message without the co-author line naming the model (house rule: no model names in anything pushed). Amended and force-pushed my own branch: `cl-8.omkneehealth.synthetic/user-guide` b32800a..3e4ddce (was 50123dd, same tree). Sent to the keeper, who stacks the footer link and sitemap and sends both to the reviewers.
 - Rule taken on (role.md): no co-author line in commits. My earlier commits on this home's dev keep it; dev history is not rewritten.

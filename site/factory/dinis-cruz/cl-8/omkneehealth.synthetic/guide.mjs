@@ -116,7 +116,9 @@ console.log(`guide/how-to-use-my-knee-score.md: ${SECTIONS.length} sections, ${u
 // ---- the page for the site (review branch) ----
 if (site) {
   const root = site.replace(/\/?$/, '/')
-  const terms = readFileSync(join(root, 'terms.html'), 'utf8')
+  // Once the page is in the site, keep its own head and footer (the keeper's edits: footer date, links); else start from terms.html
+  const existing = join(root, 'how-to-use.html')
+  const terms = readFileSync(existsSync(existing) ? existing : join(root, 'terms.html'), 'utf8')
   const desc = 'How to use My Knee Score: taking the test, reading your score, saving to your own Google Drive, My area, privacy and debug mode, step by step with screenshots.'
   const title = 'How to use My Knee Score'
   let head = terms.slice(0, terms.indexOf('<main id="top">'))
@@ -127,7 +129,7 @@ if (site) {
     .replace(/(<meta property="og:title" content=")[^"]*/, `$1${title} | My Knee Score`)
     .replace(/(<meta name="twitter:title" content=")[^"]*/, `$1${title} | My Knee Score`)
     .replace(/terms\.html"/g, 'how-to-use.html"')
-    .replace('<link href="css/account.css" rel="stylesheet">', '<link href="css/account.css" rel="stylesheet">\n<link href="css/help.css" rel="stylesheet">')
+    .replace(/<link href="css\/account\.css" rel="stylesheet">(\n<link href="css\/help\.css" rel="stylesheet">)?/, '<link href="css/account.css" rel="stylesheet">\n<link href="css/help.css" rel="stylesheet">')
   const foot = terms.slice(terms.indexOf('</main>'))
   let body = `<main id="top">
 
