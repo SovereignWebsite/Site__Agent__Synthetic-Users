@@ -65,7 +65,7 @@ const SECTIONS = [
   { id: 'my-area', title: 'My area: your knee over time', body: [
     '**My area** (top right, or "See all my scores, with the trend") reads your saved results back from your Drive, in your browser. It shows your latest score and its band, how it changed since the time before, and a trend chart with the window for your next test.',
     '**Your results** lists every result; open one to see its full report with your answers. **See the full report** opens the latest.',
-  ], shots: [S('signed-in', '05-my-area-1280.png', 'Test data: My area, latest score 78 with a trend from 54 to 69 to 78.'),
+  ], shots: [S('signed-in', '05-my-area-1280.png', 'Test data: My area, latest score 78 on 18 Dec 2026, with the trend of the earlier results.'),
              S('signed-in', '07-my-area-report-1280.png', 'Test data: the full report of one result, with the breakdown and the answers.')] },
 
   { id: 'paper', title: 'Adding a score from before', body: [

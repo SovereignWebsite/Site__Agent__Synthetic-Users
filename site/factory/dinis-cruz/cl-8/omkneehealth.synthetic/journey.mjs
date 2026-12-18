@@ -225,8 +225,9 @@ const JOURNEYS = {
         await p.waitForTimeout(500)
       })
 
-      // Part 2: My area, signed in (kept sign-in), with made-up earlier results.
-      j.standin.set({ resumed: true, seed: STANDIN_SEED })
+      // Part 2: My area, signed in (kept sign-in), with the made-up earlier results and the one just saved, so dates agree.
+      const savedNow = await j.page.evaluate(() => (window.__drive && window.__drive.saved) || []).catch(() => [])
+      j.standin.set({ resumed: true, seed: savedNow.length ? savedNow : STANDIN_SEED })
       await j.go('/my-scores.html', 'my-area', 'My area: latest score and trend (test data)', { wait: '#msHave:not([hidden])' })
       await j.shot('my-area-list', 'My area: your results', async p => p.locator('#msList').scrollIntoViewIfNeeded())
       await j.act('my-area-report', 'My area: See the full report', async p => { await p.locator('#msLatestReport').click(); await p.waitForTimeout(600) })

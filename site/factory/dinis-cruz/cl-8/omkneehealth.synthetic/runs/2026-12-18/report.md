@@ -34,4 +34,4 @@ Run by hand by cl-8.omkneehealth.synthetic@dinis (gen 1): `node journey.mjs all`
 - **SY-2 fixed:** the Drive step before the questions shows no question count and no progress (`home-test/03-test-gate-1280.png`).
 - **SY-3 fixed:** after saving a new result with the stand-in, the home page reads "Your last saved score: 78 out of 100, Good (70-84), on 18 Dec 2026" (`signed-in/04-account-menu-1280.png`).
 - **SY-1 kept** by the keeper (no CSP change): the same console error still shows, as expected.
-- Guide: those two screenshots refreshed on Site__Health__MyKneeScore branch `cl-8.omkneehealth.synthetic/guide-refresh` (7431046..e805d0e).
+- Guide: refreshed on Site__Health__MyKneeScore branch `cl-8.omkneehealth.synthetic/guide-refresh`: e805d0e (two shots), then all signed-in shots from one run (journey.mjs now carries the result saved in part 1 into My area, so dates agree), range 7431046..HEAD.
