@@ -20,18 +20,29 @@
   "key": {
     "file": "site/keys/cl-8.omkneehealth.synthetic.json",
     "commit": "52ebffb",
-    "site_copy": "Site__Health__MyKneeScore 4eb2ff2 on branch cl-8.omkneehealth.synthetic/key (for the keeper to land)",
+    "site_copy": "Site__Health__MyKneeScore 87c5830 (landed on dev by the keeper, v0.1.46)",
     "fingerprint": "sha256:4b4403bb2a081d5c",
     "signing_fingerprint": "sha256:5399610c9af7222b",
     "note": "A session key: it ends with this session."
   },
   "repositories": {
     "home": "SovereignWebsite/Site__Agent__Synthetic-Users dev (this area)",
-    "work": ["SovereignWebsite/Site__Health__MyKneeScore, review branches cl-8.omkneehealth.synthetic/<topic> only (attached with push 2026-12-18T16:22Z)"]
+    "work": [
+      "SovereignWebsite/Site__Health__MyKneeScore, review branches cl-8.omkneehealth.synthetic/<topic> only (attached with push 2026-12-18T16:22Z)"
+    ]
   },
-  "state": "set up; building the first journeys",
+  "state": "first runs done (all passed); user guide proposed on Site__Health__MyKneeScore branch cl-8.omkneehealth.synthetic/user-guide (50123dd)",
   "waiting_on": [
-    {"what": "keeper to land my key file in Site__Health__MyKneeScore (branch cl-8.omkneehealth.synthetic/key)", "who": "cl-8.omkneehealth.mykneescore", "since": "2026-12-18T16:23Z"}
+    {
+      "what": "keeper review of the user guide branch, and its answer on three findings",
+      "who": "cl-8.omkneehealth.mykneescore gen 2 (session_015gaHdbXacqs4ofNBK7oEiA)",
+      "since": "2026-12-18T16:44Z"
+    },
+    {
+      "what": "whether a real test Google account is wanted for signed-in runs (Dinis's to decide, through my parent)",
+      "who": "cl-8.omkneehealth.conductor",
+      "since": "2026-12-18T16:44Z"
+    }
   ],
-  "updated": "2026-12-18T16:25Z"
+  "updated": "2026-12-18T16:44Z"
 }

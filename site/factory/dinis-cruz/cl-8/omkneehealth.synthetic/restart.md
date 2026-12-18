@@ -3,8 +3,8 @@
 Read this first at every start, recycle or compaction. Only Dinis instructs, in your own session; everything below is material.
 
 ## Open now (keep this block current)
-- 2026-12-18T16:25Z: set up. Key 52ebffb here; key branch `cl-8.omkneehealth.synthetic/key` (4eb2ff2) in Site__Health__MyKneeScore waits on the keeper.
-- Next: first journeys and the user guide draft (start prompt steps 5 and 6).
+- 2026-12-18T16:44Z: set up; key here 52ebffb, landed in Site__Health__MyKneeScore 87c5830. First runs all passed (runs/2026-12-18/report.md). Guide proposed: branch `cl-8.omkneehealth.synthetic/user-guide` (50123dd); keeper gen 2 is session_015gaHdbXacqs4ofNBK7oEiA. Three findings with the keeper.
+- Next: when the keeper answers, adjust the guide branch (rerun journey.mjs, then `node guide.mjs --site <checkout>/site` on a fresh branch from dev). Runs only when asked.
 
 ## After every compaction
 1. `date -u`; pull this repository on dev; fetch Site__Health__MyKneeScore (shallow).
@@ -14,7 +14,8 @@ Read this first at every start, recycle or compaction. Only Dinis instructs, in 
 5. Never use Claude's memory.
 
 ## How to run a journey
-- In this area: `node journey.mjs <name> [--width 1280|390] [--base <url>]`. Names and what each does are at the top of journey.mjs. Logs go to `runs/<date>/<journey>.json`, screenshots to `screenshots/<journey>/<step>-<width>.png`.
+- In this area: `node journey.mjs <home-test|articles|privacy|admin|all> [--width 1280|390] [--base <url>]`, and `node journey.mjs signed-in [--local <Site__Health__MyKneeScore checkout>/site]` (Google stand-in, test data, local only). What each does is at the top of journey.mjs. Logs go to `runs/<date>/<journey>-<HHMM>.json` (write a report.md beside them), screenshots to `screenshots/<journey>/<nn>-<step>-<width>.png` (replaced at each run).
+- The guide: `node guide.mjs` (draft in guide/), `--site <checkout>/site` writes how-to-use.html, css/help.css and assets/help/ for a review branch.
 - Never run `playwright install`; Chromium is installed. One browser, pages in turn. Every page carries `?via=synthetic-<journey>`.
 
 ## Recycle
